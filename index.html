@@ -129,9 +129,7 @@
   (function initTheme() {
     var saved = null;
     try { saved = localStorage.getItem("ts-theme"); } catch (e) {}
-    if (!saved) {
-      saved = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
-    }
+    if (saved !== "light" && saved !== "dark") saved = "dark";
     applyTheme(saved);
   })();
 
