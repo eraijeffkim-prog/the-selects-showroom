@@ -15,8 +15,8 @@
       "code": "692401",
       "badge": "NEW",
       "images": [
-        { "src": "assets/692401-look-black.jpg", "alt": "푸마 여성 숏 덕다운 재킷 블랙 착장" },
-        { "src": "assets/692401-hero.jpg", "alt": "푸마 여성 숏 덕다운 재킷 골드 착장" }
+        { "src": "assets/692401-hero.jpg", "alt": "푸마 여성 숏 덕다운 재킷 골드 착장" },
+        { "src": "assets/692401-look-black.jpg", "alt": "푸마 여성 숏 덕다운 재킷 블랙 착장" }
       ],
       "colors": [
         { "name": "골드", "hex": "#a89a86" },
