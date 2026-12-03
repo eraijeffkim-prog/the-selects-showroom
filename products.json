@@ -3,9 +3,90 @@
     "name": "THE SELECTS",
     "tagline": "GLOBAL MULTI-SHOP SELECTION",
     "location": "SEOUL",
-    "updated": "2026-12-01"
+    "updated": "2026-12-03"
   },
   "products": [
+    {
+      "id": "13904807773",
+      "added_at": "2026-12-03T04:36:56.829Z",
+      "brand": "NEPA",
+      "name": "네파 여성 벨티드 숄 후드 미드 구스다운 재킷",
+      "name_en": "Women's Belted Shawl Hood Mid Goose Down Jacket",
+      "code": "13904807773",
+      "badge": "NEW",
+      "images": [
+        {
+          "src": "https://shop-phinf.pstatic.net/20261129_167/1795882360869bXMQk_JPEG/37339956043887675_1696432377.jpg?type=o1000_webp",
+          "alt": "네파 여성 벨티드 숄 후드 미드 구스다운 재킷 대표 이미지"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261129_215/1795882358525RngV3_JPEG/37117226337354005_1154657674.jpg?type=o1000_webp",
+          "alt": "네파 여성 구스다운 재킷 상품 이미지"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261129_123/1795882359311XHUr5_JPEG/130015203429264909_662234038.jpg?type=o1000_webp",
+          "alt": "네파 여성 구스다운 재킷 추가 이미지"
+        }
+      ],
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#141414"
+        },
+        {
+          "name": "브라운",
+          "hex": "#533830"
+        },
+        {
+          "name": "그레이쉬 베이지",
+          "hex": "#b6aea0"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "price": 178000,
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13904807773"
+      },
+      "specs": [
+        {
+          "label": "소재",
+          "value": "겉감·안감 나일론 100% · 주머니 안감 폴리에스터 100%"
+        },
+        {
+          "label": "충전재",
+          "value": "거위솜털 80% · 거위깃털 20%"
+        },
+        {
+          "label": "원산지",
+          "value": "베트남"
+        },
+        {
+          "label": "출고",
+          "value": "대금 지급일로부터 3일 이내 발송"
+        },
+        {
+          "label": "배송",
+          "value": "무료배송 · 택배"
+        },
+        {
+          "label": "교환·반품",
+          "value": "구매처 접수 · 왕복 배송비 7,500원"
+        }
+      ],
+      "note": "모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 가격과 옵션은 스마트스토어에서 확인해 주세요.",
+      "keywords": [
+        "네파",
+        "여성구스다운",
+        "여성패딩",
+        "벨티드다운",
+        "미드다운"
+      ]
+    },
     {
       "id": "693078-692547",
       "added_at": "2026-12-01T13:40:00+09:00",
