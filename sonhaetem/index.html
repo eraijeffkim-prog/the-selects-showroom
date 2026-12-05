@@ -3,29 +3,34 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>모르면 손해템 — 영상 속 화제템 바로 찾기</title>
-  <meta name="description" content="유튜브 모르면 손해템(@sonhaetem) 영상 속 번호만 입력하면 바로 찾을 수 있는 쇼핑 쇼룸" />
+  <title>모르면 손해템 쇼룸 — 새 주소로 이동합니다</title>
+  <meta name="description" content="모르면 손해템(@sonhaetem) 쇼룸이 새 주소로 이전했습니다." />
+  <link rel="canonical" href="https://eraijeffkim-prog.github.io/sonhaetem-showroom/" />
+  <meta name="robots" content="noindex" />
+  <meta http-equiv="refresh" content="0; url=https://eraijeffkim-prog.github.io/sonhaetem-showroom/" />
+  <script>
+    (function () {
+      var BASE = 'https://eraijeffkim-prog.github.io/sonhaetem-showroom/';
+      var target = BASE + window.location.search + window.location.hash;
+      window.location.replace(target);
+    })();
+  </script>
   <style>
-    :root {
-      --bg: #0f1115;
-      --card: #181b22;
-      --border: #262b36;
-      --text: #f3f5f8;
-      --muted: #9aa3b2;
-      --accent: #ff4d2e;
-      --accent-hover: #ff6448;
-      --badge: #232834;
-    }
+    :root { color-scheme: dark; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.5;
-      padding: 20px 16px 48px;
+      background: #0f1115;
+      color: #f3f5f8;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      line-height: 1.55;
+      text-align: center;
     }
-    .wrap { max-width: 520px; margin: 0 auto; }
-    header { text-align: center; margin-bottom: 18px; }
+    .box { max-width: 420px; width: 100%; }
     .tag {
       display: inline-block;
       background: rgba(255, 77, 46, 0.14);
@@ -34,197 +39,41 @@
       font-weight: 700;
       padding: 4px 10px;
       border-radius: 999px;
-      margin-bottom: 10px;
+      margin-bottom: 14px;
     }
-    h1 { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 6px; }
-    .sub { font-size: 14px; color: var(--muted); }
-    .notice {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 10px 12px;
-      font-size: 12px;
-      color: var(--muted);
-      margin-bottom: 16px;
-      text-align: center;
-    }
-    .search-box {
-      position: sticky;
-      top: 10px;
-      z-index: 10;
-      background: var(--bg);
-      padding-bottom: 12px;
-    }
-    input[type="search"] {
-      width: 100%;
-      background: var(--card);
-      border: 1.5px solid var(--border);
-      border-radius: 12px;
-      padding: 13px 16px;
-      color: var(--text);
-      font-size: 15px;
-      outline: none;
-    }
-    input[type="search"]:focus { border-color: var(--accent); }
-    .chips { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
-    .chip {
-      background: var(--badge);
-      color: var(--muted);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 6px 12px;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
-    .list { display: grid; gap: 12px; margin-top: 6px; }
-    .item {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .item-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-    .num {
-      background: rgba(255, 77, 46, 0.16);
-      color: #ff7a63;
-      font-weight: 800;
-      font-size: 13px;
-      padding: 4px 10px;
-      border-radius: 8px;
-    }
-    .cat { font-size: 12px; color: var(--muted); }
-    .title { font-size: 17px; font-weight: 700; line-height: 1.35; }
-    .desc { font-size: 13.5px; color: var(--muted); }
-    .btn {
+    h1 { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+    p { font-size: 14px; color: #9aa3b2; margin-bottom: 18px; }
+    a.btn {
       display: block;
-      text-align: center;
       text-decoration: none;
-      background: var(--accent);
+      background: #ff4d2e;
       color: #fff;
       font-weight: 700;
       font-size: 15px;
-      padding: 12px 16px;
+      padding: 13px 16px;
       border-radius: 11px;
-      margin-top: 4px;
     }
-    .btn:hover { background: var(--accent-hover); }
-    .empty {
-      text-align: center;
-      color: var(--muted);
-      padding: 36px 16px;
-      background: var(--card);
-      border-radius: 14px;
-      border: 1px dashed var(--border);
-      display: none;
-    }
-    footer { margin-top: 28px; text-align: center; font-size: 12px; color: var(--muted); }
-    footer a { color: var(--text); text-decoration: underline; }
+    a.btn:hover { background: #ff6448; }
+    .url { font-size: 11.5px; color: #6e7686; margin: 14px 0 0; word-break: break-all; }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div class="tag">@sonhaetem 공식 쇼룸</div>
-      <h1>모르면 손해템</h1>
-      <p class="sub">영상 속 <strong>번호(예: 01, 02, 03)</strong>나 상품명을 입력해 바로 확인하세요</p>
-    </header>
-
-    <div class="notice">
-      이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
-    </div>
-
-    <div class="search-box">
-      <input id="q" type="search" placeholder="번호 또는 상품명 검색 (예: 01, 샤크, 가히, 네스프레소)" autocomplete="off" />
-      <div class="chips" id="chips">
-        <button class="chip active" data-filter="all">전체 (3)</button>
-        <button class="chip" data-filter="01">#01 샤크</button>
-        <button class="chip" data-filter="02">#02 가히</button>
-        <button class="chip" data-filter="03">#03 네스프레소</button>
-      </div>
-    </div>
-
-    <div class="list" id="list">
-      <article class="item" data-num="01" data-keywords="01 #01 샤크 에보파워 무선 청소기 핸디">
-        <div class="item-top">
-          <span class="num">#01</span>
-          <span class="cat">생활가전 · 청소기</span>
-        </div>
-        <h2 class="title">샤크 에보파워 시스템 부스트 무선 청소기</h2>
-        <p class="desc">가벼운데 흡입력 강한 초경량 무선 청소기. 틈새·차량·거실 한 번에 해결.</p>
-        <a class="btn" href="https://link.coupang.com/a/jbq3OPATtY" target="_blank" rel="noopener noreferrer">쿠팡에서 최저가·상세 보기 →</a>
-      </article>
-
-      <article class="item" data-num="02" data-keywords="02 #02 가히 멀티밤 스틱 보습 주름">
-        <div class="item-top">
-          <span class="num">#02</span>
-          <span class="cat">뷰티 · 스킨케어</span>
-        </div>
-        <h2 class="title">가히(KAHI) 링클 바운스 멀티밤</h2>
-        <p class="desc">겨울철 건조한 눈가·입가·목에 쓱 바르는 휴대용 집중 보습 멀티밤.</p>
-        <a class="btn" href="https://link.coupang.com/a/jbrJRZwgoK" target="_blank" rel="noopener noreferrer">쿠팡에서 최저가·상세 보기 →</a>
-      </article>
-
-      <article class="item" data-num="03" data-keywords="03 #03 네스프레소 버츄오 팝 커피머신 캡슐">
-        <div class="item-top">
-          <span class="num">#03</span>
-          <span class="cat">주방가전 · 커피머신</span>
-        </div>
-        <h2 class="title">네스프레소 버츄오 팝 커피머신</h2>
-        <p class="desc">컴팩트한 사이즈에 풍성한 크레마, 버튼 한 번으로 홈카페 완성.</p>
-        <a class="btn" href="https://link.coupang.com/a/jbrbL6ixvo" target="_blank" rel="noopener noreferrer">쿠팡에서 최저가·상세 보기 →</a>
-      </article>
-    </div>
-
-    <div class="empty" id="empty">일치하는 번호나 상품이 없습니다.</div>
-
-    <footer>
-      <p>유튜브 채널 <a href="https://www.youtube.com/@sonhaetem" target="_blank" rel="noopener noreferrer">@sonhaetem</a></p>
-    </footer>
+  <div class="box">
+    <div class="tag">@sonhaetem 쇼룸</div>
+    <h1>새 주소로 이동합니다</h1>
+    <p>모르면 손해템 쇼룸이 이전했습니다.<br />자동으로 이동하지 않으면 아래 버튼을 눌러 주세요.</p>
+    <a class="btn" id="go" href="https://eraijeffkim-prog.github.io/sonhaetem-showroom/">쇼룸 바로 가기 →</a>
+    <p class="url" id="url">eraijeffkim-prog.github.io/sonhaetem-showroom/</p>
   </div>
-
   <script>
-    const q = document.getElementById('q');
-    const items = Array.from(document.querySelectorAll('.item'));
-    const chips = Array.from(document.querySelectorAll('.chip'));
-    const empty = document.getElementById('empty');
-    let activeFilter = 'all';
-
-    function render() {
-      const term = q.value.trim().toLowerCase().replace(/^#/, '');
-      let visible = 0;
-      items.forEach((el) => {
-        const num = el.dataset.num;
-        const kw = el.dataset.keywords.toLowerCase();
-        const matchFilter = activeFilter === 'all' || num === activeFilter;
-        const matchQuery = !term || num.includes(term) || kw.includes(term);
-        const show = matchFilter && matchQuery;
-        el.style.display = show ? 'flex' : 'none';
-        if (show) visible++;
-      });
-      empty.style.display = visible === 0 ? 'block' : 'none';
-    }
-
-    q.addEventListener('input', () => {
-      if (q.value.trim()) {
-        activeFilter = 'all';
-        chips.forEach((c) => c.classList.toggle('active', c.dataset.filter === 'all'));
+    (function () {
+      var BASE = 'https://eraijeffkim-prog.github.io/sonhaetem-showroom/';
+      var extra = window.location.search + window.location.hash;
+      if (extra) {
+        document.getElementById('go').setAttribute('href', BASE + extra);
+        document.getElementById('url').textContent = 'eraijeffkim-prog.github.io/sonhaetem-showroom/' + extra;
       }
-      render();
-    });
-
-    chips.forEach((chip) => {
-      chip.addEventListener('click', () => {
-        activeFilter = chip.dataset.filter;
-        q.value = '';
-        chips.forEach((c) => c.classList.toggle('active', c === chip));
-        render();
-      });
-    });
+    })();
   </script>
 </body>
 </html>
