@@ -3,7 +3,7 @@
     "name": "THE SELECTS",
     "tagline": "GLOBAL MULTI-SHOP SELECTION",
     "location": "SEOUL",
-    "updated": "2026-12-05"
+    "updated": "2026-12-06"
   },
   "products": [
     {
@@ -50,7 +50,8 @@
       ],
       "price": 178000,
       "links": {
-        "smartstore": "https://smartstore.naver.com/eraitrading/products/13904807773"
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13904807773",
+        "toss": "https://toss.shopping/i/2755136765"
       },
       "specs": [
         {
@@ -132,7 +133,8 @@
       "price": 99000,
       "links": {
         "smartstore": "https://smartstore.naver.com/eraitrading/products/13912773850",
-        "coupang": "https://www.coupang.com/vp/products/9863883514?vendorItemId=96449536713"
+        "coupang": "https://www.coupang.com/vp/products/9863883514?vendorItemId=96449536713",
+        "toss": "https://toss.shopping/i/2751114245"
       },
       "specs": [
         {

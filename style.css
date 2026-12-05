@@ -410,13 +410,22 @@ a { color: inherit; text-decoration: none; }
   white-space: nowrap;
 }
 
-.cta { display: flex; flex-direction: column; gap: 8px; margin-top: 14px; }
+/* 다중 채널 버튼 — 1개: 전체 폭 / 2개: 스마트스토어 위 + 다른 채널 아래 전체 폭
+   / 3개: 스마트스토어 전체 폭 + 쿠팡·토스쇼핑 2칸 */
+.cta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+.cta > .btn--solid { grid-column: 1 / -1; }
+.cta > .btn--store:nth-child(2):last-child { grid-column: 1 / -1; }
 
 .btn {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 8px;
   min-height: 48px;
   padding: 0 16px;
   border: 1px solid var(--line);
@@ -430,6 +439,34 @@ a { color: inherit; text-decoration: none; }
 .btn--solid:hover { opacity: 0.88; }
 .btn--ghost:hover { border-color: var(--fg); }
 .btn svg { width: 13px; height: 13px; flex: none; opacity: 0.75; }
+
+.btn__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.btn--store {
+  min-height: 44px;
+  padding: 0 13px;
+  background: transparent;
+  color: var(--fg);
+}
+.btn--store .btn__label { font-size: 12px; }
+.btn--store:hover { border-color: var(--fg); }
+
+.ch-dot { width: 7px; height: 7px; border-radius: 999px; flex: none; }
+.btn--coupang .ch-dot { background: #ff5a2e; }
+.btn--toss .ch-dot { background: #3b82f6; }
+
+@media (max-width: 359px) {
+  .cta { grid-template-columns: 1fr; }
+  .cta > .btn--store { grid-column: 1 / -1; }
+  .btn--store { min-height: 46px; }
+}
 .btn .ch {
   font-size: 9px;
   letter-spacing: 0.18em;

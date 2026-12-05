@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>THE SELECTS — Global Multi-Shop Selection</title>
-<meta name="description" content="THE SELECTS. 글로벌 브랜드 셀렉션 쇼룸. 엄선한 상품과 스마트스토어 구매 링크를 한 화면에서 확인하세요.">
+<meta name="description" content="THE SELECTS. 글로벌 브랜드 셀렉션 쇼룸. 엄선한 상품과 스마트스토어·쿠팡·토스쇼핑 구매 링크를 한 화면에서 확인하세요.">
 <meta name="theme-color" content="#0a0a0b" id="themeColor">
 <meta property="og:type" content="website">
 <meta property="og:title" content="THE SELECTS">
@@ -21,7 +21,7 @@
 <meta name="twitter:description" content="글로벌 브랜드 셀렉션 쇼룸 — 엄선한 상품을 한 화면에서.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="favicon.svg">
-<link rel="stylesheet" href="style.css?v=20261205-video-fit-2">
+<link rel="stylesheet" href="style.css?v=20261206-channels">
 </head>
 <body>
 <div class="app">
@@ -153,10 +153,6 @@
     return null;
   }
 
-  function storeLink(p) {
-    return (p.links && p.links.smartstore) ? String(p.links.smartstore) : "";
-  }
-
   function matches(p, q) {
     if (!q) return true;
     var pool = [p.code, p.id, p.name, p.name_en, p.brand]
@@ -215,25 +211,45 @@
     return out ? '<div class="attrs">' + out + "</div>" : "";
   }
 
+  /* 판매 채널 우선순위: 1) 스마트스토어(수수료 최저·메인 강조) 2) 쿠팡 3) 토스쇼핑
+     products.json 의 links 에 실제 주소가 있는 채널만 버튼으로 그립니다. */
+  var CHANNELS = [
+    { key: "smartstore", label: "스마트스토어에서 보기", cls: "btn--solid", primary: true },
+    { key: "coupang", label: "쿠팡에서 보기", cls: "btn--store btn--coupang" },
+    { key: "toss", label: "토스쇼핑에서 보기", cls: "btn--store btn--toss" }
+  ];
+
+  var ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>';
+
+  function activeChannels(p) {
+    var links = (p && p.links) || {};
+    return CHANNELS.filter(function (c) { return links[c.key]; });
+  }
+
   function ctaHTML(p) {
+    var links = (p && p.links) || {};
     var price = priceOf(p);
-    var link = storeLink(p);
-    var label = '스마트스토어에서 보기' + (price != null ? " · " + won(price) : "");
-    var arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>';
+    var active = activeChannels(p);
 
-    var btn = link
-      ? '<a class="btn btn--solid" href="' + esc(link) + '" target="_blank" rel="noopener noreferrer">' + esc(label) + arrow + "</a>"
-      : '<button class="btn btn--solid" type="button" data-pending="1">' + esc(label) + arrow + "</button>";
-    var coupang = p.links && p.links.coupang;
-    if (coupang) btn += '<a class="btn btn--ghost" href="' + esc(coupang) + '" target="_blank" rel="noopener noreferrer">쿠팡에서 보기</a>';
+    var btn = active.map(function (c) {
+      var label = c.primary && price != null ? c.label + " · " + won(price) : c.label;
+      var dot = c.primary ? "" : '<i class="ch-dot" aria-hidden="true"></i>';
+      return '<a class="btn ' + c.cls + '" href="' + esc(links[c.key]) + '" target="_blank" rel="noopener noreferrer">' +
+        '<span class="btn__label">' + dot + esc(label) + "</span>" + ARROW + "</a>";
+    }).join("");
 
-    return (
-      '<div class="cta">' + btn + "</div>" +
-      '<p class="hint">' + (link
-        ? (coupang ? "색상·사이즈·현재 가격과 구매·배송 안내는 각 판매처에서 확인하세요." : "구매·결제·배송은 스마트스토어에서 진행됩니다.")
-        : "스마트스토어 직링크 연결 중입니다. 곧 바로 구매하실 수 있습니다.") +
-      "</p>"
-    );
+    if (!links.smartstore) {
+      btn = '<button class="btn btn--solid" type="button" data-pending="1">' +
+        '<span class="btn__label">스마트스토어에서 보기' + (price != null ? " · " + won(price) : "") + "</span>" + ARROW + "</button>" + btn;
+    }
+
+    var hint;
+    if (!links.smartstore) hint = "스마트스토어 직링크 연결 중입니다. 곧 바로 구매하실 수 있습니다.";
+    else if (active.length > 1) hint = "색상·사이즈·현재 가격과 구매·배송 안내는 각 판매처에서 확인하세요.";
+    else hint = "구매·결제·배송은 스마트스토어에서 진행됩니다.";
+
+    return '<div class="cta" data-channels="' + active.length + '">' + btn + "</div>" +
+      '<p class="hint">' + hint + "</p>";
   }
 
   function specsHTML(p) {
