@@ -7,6 +7,106 @@
   },
   "products": [
     {
+      "id": "699920",
+      "added_at": "2026-12-05T17:32:38.252Z",
+      "brand": "LAP",
+      "name": "LAP 여성 기모 부클 레터링 후디",
+      "code": "699920",
+      "badge": "NEW",
+      "images": [
+        {
+          "src": "assets/lap-699920-691630-rev10.webp",
+          "alt": "LAP 후디 조거 착장 참고 영상"
+        }
+      ],
+      "colors": [
+        {
+          "name": "차콜 그레이",
+          "hex": "#3c3c3c"
+        },
+        {
+          "name": "그레이 멜란지",
+          "hex": "#999999"
+        },
+        {
+          "name": "오트밀 멜란지",
+          "hex": "#ddd4c3"
+        }
+      ],
+      "sizes": [
+        "S/M",
+        "M/L"
+      ],
+      "price": 50000,
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13910043387",
+        "coupang": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738"
+      },
+      "specs": [
+        {
+          "label": "구매 안내",
+          "value": "스마트스토어는 단품, 쿠팡은 후디와 조거 세트입니다."
+        }
+      ],
+      "note": "스마트스토어는 후디 단품입니다. 조거는 별도 구매이며 쿠팡 링크는 후디·조거 세트입니다.",
+      "keywords": [
+        "LAP",
+        "후디",
+        "조거",
+        "기모"
+      ]
+    },
+    {
+      "id": "691630",
+      "added_at": "2026-12-05T17:32:38.252Z",
+      "brand": "LAP",
+      "name": "LAP 여성 기모 조거 팬츠",
+      "code": "691630",
+      "badge": "NEW",
+      "images": [
+        {
+          "src": "assets/lap-699920-691630-rev10.webp",
+          "alt": "LAP 후디 조거 착장 참고 영상"
+        }
+      ],
+      "colors": [
+        {
+          "name": "차콜 그레이",
+          "hex": "#3c3c3c"
+        },
+        {
+          "name": "그레이 멜란지",
+          "hex": "#999999"
+        },
+        {
+          "name": "오트밀 멜란지",
+          "hex": "#ddd4c3"
+        }
+      ],
+      "sizes": [
+        "S/M",
+        "M/L"
+      ],
+      "price": 47000,
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13910035317",
+        "coupang": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738"
+      },
+      "specs": [
+        {
+          "label": "구매 안내",
+          "value": "스마트스토어는 단품, 쿠팡은 후디와 조거 세트입니다."
+        }
+      ],
+      "note": "스마트스토어는 조거 단품입니다. 후디는 별도 구매이며 쿠팡 링크는 후디·조거 세트입니다.",
+      "keywords": [
+        "LAP",
+        "후디",
+        "조거",
+        "기모"
+      ]
+    },
+    {
       "id": "13904807773",
       "added_at": "2026-12-03T04:36:56.829Z",
       "brand": "NEPA",
