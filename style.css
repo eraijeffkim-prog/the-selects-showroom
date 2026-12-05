@@ -229,6 +229,8 @@ a { color: inherit; text-decoration: none; }
 
 .gallery__track {
   display: flex;
+  width: 100%;
+  min-width: 0;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scrollbar-width: none;
@@ -238,6 +240,9 @@ a { color: inherit; text-decoration: none; }
 
 .gallery__slide {
   flex: 0 0 100%;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
   scroll-snap-align: start;
   position: relative;
   background: var(--bg-soft);
@@ -249,7 +254,7 @@ a { color: inherit; text-decoration: none; }
 }
 .gallery--video .gallery__track { aspect-ratio: 9 / 16; }
 .gallery--video .gallery__slide img { object-fit: contain; }
-.gallery__slide video { display: block; width: 100%; height: 100%; object-fit: contain; background: #0a0a0b; }
+.gallery__slide video { display: block; width: 100%; max-width: 100%; height: 100%; aspect-ratio: 9 / 16; object-fit: contain; background: #0a0a0b; }
 .gallery--video .dots { bottom: auto; top: 12px; pointer-events: none; }
 .gallery--video .dots button { pointer-events: auto; min-width: 16px; height: 8px; }
 .video-credit { color: var(--muted); font-size: 11px; line-height: 1.6; margin: 12px 0 0; }
