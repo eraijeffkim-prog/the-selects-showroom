@@ -62,7 +62,7 @@
   <footer class="foot">
     <div>
       <div class="foot__name">The Selects</div>
-      <div class="foot__sub">본 페이지는 판매 채널 안내용 쇼룸입니다.<br>구매·배송·교환은 스마트스토어에서 진행됩니다.</div>
+      <div class="foot__sub">본 페이지는 판매 채널 안내용 쇼룸입니다.<br>구매·배송·교환은 각 판매처에서 진행됩니다.</div>
     </div>
     <div class="foot__right">
       Seoul<br>KR
@@ -175,15 +175,20 @@
         : '<div class="gallery__slide is-empty">' + esc(p.code || "THE SELECTS") + "</div>";
     }).join("");
 
-    var dots = imgs.length > 1 ? imgs.map(function (_, i) {
-      return '<button type="button" data-dot="' + i + '" class="' + (i === 0 ? "on" : "") + '" aria-label="이미지 ' + (i + 1) + '"></button>';
+    var labels = imgs.map(function (_, i) { return '이미지 ' + (i + 1); });
+    if (p.video && p.video.src) {
+      slides = '<div class="gallery__slide"><video controls playsinline preload="metadata" src="' + esc(p.video.src) + '" poster="' + esc(p.video.poster || '') + '" aria-label="' + esc(p.name + ' 16초 룩북 영상') + '">브라우저에서 영상을 지원하지 않습니다.</video></div>' + slides;
+      labels.unshift('룩북 영상');
+    }
+    var dots = labels.length > 1 ? labels.map(function (label, i) {
+      return '<button type="button" data-dot="' + i + '" class="' + (i === 0 ? "on" : "") + '" aria-label="' + esc(label) + '"></button>';
     }).join("") : "";
 
     return (
-      '<div class="gallery">' +
+      '<div class="gallery' + (p.video && p.video.src ? ' gallery--video' : '') + '">' +
         '<div class="gallery__track" data-track>' + slides + "</div>" +
-        (p.badge ? '<span class="badge">' + esc(p.badge) + "</span>" : "") +
-        (p.brand ? '<span class="badge badge--brand">' + esc(p.brand) + "</span>" : "") +
+        (p.badge && !p.video ? '<span class="badge">' + esc(p.badge) + "</span>" : "") +
+        (p.brand && !p.video ? '<span class="badge badge--brand">' + esc(p.brand) + "</span>" : "") +
         (dots ? '<div class="dots" data-dots>' + dots + "</div>" : "") +
       "</div>"
     );
@@ -211,11 +216,13 @@
     var btn = link
       ? '<a class="btn btn--solid" href="' + esc(link) + '" target="_blank" rel="noopener noreferrer">' + esc(label) + arrow + "</a>"
       : '<button class="btn btn--solid" type="button" data-pending="1">' + esc(label) + arrow + "</button>";
+    var coupang = p.links && p.links.coupang;
+    if (coupang) btn += '<a class="btn btn--ghost" href="' + esc(coupang) + '" target="_blank" rel="noopener noreferrer">쿠팡에서 보기</a>';
 
     return (
       '<div class="cta">' + btn + "</div>" +
       '<p class="hint">' + (link
-        ? "구매·결제·배송은 스마트스토어에서 진행됩니다."
+        ? (coupang ? "색상·사이즈·현재 가격과 구매·배송 안내는 각 판매처에서 확인하세요." : "구매·결제·배송은 스마트스토어에서 진행됩니다.")
         : "스마트스토어 직링크 연결 중입니다. 곧 바로 구매하실 수 있습니다.") +
       "</p>"
     );
@@ -253,6 +260,7 @@
             '<span class="v">' + won(price) + "</span>" +
           "</div>" +
           ctaHTML(p) +
+          (p.video && p.video.credit ? '<p class="video-credit">' + esc(p.video.credit) + ' <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></p>' : '') +
           specsHTML(p) +
         "</div>" +
       "</article>"

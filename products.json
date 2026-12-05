@@ -3,7 +3,7 @@
     "name": "THE SELECTS",
     "tagline": "GLOBAL MULTI-SHOP SELECTION",
     "location": "SEOUL",
-    "updated": "2026-12-03"
+    "updated": "2026-12-05"
   },
   "products": [
     {
@@ -117,6 +117,10 @@
         {
           "name": "블랙",
           "hex": "#141414"
+        },
+        {
+          "name": "차콜",
+          "hex": "#343942"
         }
       ],
       "sizes": [
@@ -127,12 +131,13 @@
       ],
       "price": 99000,
       "links": {
-        "smartstore": "https://smartstore.naver.com/eraitrading/products/13912773850"
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13912773850",
+        "coupang": "https://www.coupang.com/vp/products/9863883514?vendorItemId=96449536713"
       },
       "specs": [
         {
           "label": "구성",
-          "value": "후드 상의 + 조거팬츠 (상하의 세트)"
+          "value": "선택한 색상의 후드 상의 1개 + 조거팬츠 1개"
         },
         {
           "label": "소재",
@@ -144,7 +149,7 @@
         },
         {
           "label": "색상",
-          "value": "블랙"
+          "value": "블랙 · 차콜"
         },
         {
           "label": "원산지",
@@ -163,7 +168,7 @@
           "value": "구매처 접수 · 왕복 배송비 7,500원"
         }
       ],
-      "note": "상의·하의 세트 상품입니다. 코디 상품(신발 등)은 포함되지 않습니다. 모니터 환경에 따라 색상이 다르게 보일 수 있습니다.",
+      "note": "상의·하의 동일색 세트 상품입니다. 신발 등 코디 상품은 포함되지 않습니다. 영상에는 AI 연출이 포함되어 있으며 실제 색상·착용감은 상품 페이지에서 확인해 주세요.",
       "keywords": [
         "남성플리스세트",
         "남성트레이닝세트",
@@ -175,7 +180,12 @@
         "플리스상하의",
         "남성데일리웨어",
         "남성홈웨어세트"
-      ]
+      ],
+      "video": {
+        "src": "assets/693078-692547-lookbook-16s.mp4",
+        "poster": "assets/693078-692547-lookbook-poster.jpg",
+        "credit": "Music: Deck the Halls A — Kevin MacLeod (incompetech.com). 발췌·편집·페이드·음량 조정."
+      }
     },
     {
       "id": "693338-692403",

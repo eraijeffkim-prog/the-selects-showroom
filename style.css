@@ -247,6 +247,13 @@ a { color: inherit; text-decoration: none; }
   height: 100%;
   object-fit: cover;
 }
+.gallery--video .gallery__track { aspect-ratio: 9 / 16; }
+.gallery--video .gallery__slide img { object-fit: contain; }
+.gallery__slide video { display: block; width: 100%; height: 100%; object-fit: contain; background: #0a0a0b; }
+.gallery--video .dots { bottom: auto; top: 12px; pointer-events: none; }
+.gallery--video .dots button { pointer-events: auto; min-width: 16px; height: 8px; }
+.video-credit { color: var(--muted); font-size: 11px; line-height: 1.6; margin: 12px 0 0; }
+.video-credit a { text-decoration: underline; }
 .gallery__slide.is-empty {
   display: grid;
   place-items: center;
