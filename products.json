@@ -3,9 +3,74 @@
     "name": "THE SELECTS",
     "tagline": "GLOBAL MULTI-SHOP SELECTION",
     "location": "SEOUL",
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   "products": [
+    {
+      "id": "692501",
+      "added_at": "2026-12-07T11:52:41.146315+09:00",
+      "brand": "NEPA",
+      "name": "네파 여성 덕다운 후드 베스트",
+      "name_en": "Women's Hooded Duck Down Vest",
+      "code": "692501",
+      "badge": "THE SELECTS 10",
+      "images": [
+        {
+          "src": "assets/692501-bk.jpg",
+          "alt": "네파 여성 덕다운 후드 베스트 - 블랙"
+        },
+        {
+          "src": "assets/692501-lb.jpg",
+          "alt": "네파 여성 덕다운 후드 베스트 - 라이트 베이지"
+        }
+      ],
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#181818"
+        },
+        {
+          "name": "라이트 베이지",
+          "hex": "#d8cfbd"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "price": 126000,
+      "price_label": "쿠팡·토스 판매가",
+      "links": {
+        "coupang": "https://www.coupang.com/vp/products/9840327304?vendorItemId=96274975703",
+        "toss": "https://toss.shopping/i/2755140983"
+      },
+      "hide_pending_channels": true,
+      "video": {
+        "src": "assets/692501-rev05.mp4",
+        "poster": "assets/692501-rev05-cover.jpg",
+        "duration": 15.25,
+        "credit": "Music: \"Jingle Bells\" — Kevin MacLeod (incompetech.com) / CC BY 4.0. 15.25초 발췌·음량 정규화·페이드 인/아웃."
+      },
+      "specs": [
+        {
+          "label": "판매 옵션",
+          "value": "블랙·라이트 베이지 / S·M·L"
+        },
+        {
+          "label": "재고 확인",
+          "value": "2026년 12월 7일 확인. 구매 전 판매처의 옵션·재고·가격을 확인하세요."
+        }
+      ],
+      "note": "영상의 글로시 블랙은 현재 품절입니다. 코디 상품은 포함되지 않습니다. 판매처별 가격과 구매 가능한 옵션이 다를 수 있습니다.",
+      "keywords": [
+        "네파",
+        "여성덕다운",
+        "후드베스트",
+        "패딩조끼",
+        "10호"
+      ]
+    },
     {
       "id": "699920",
       "added_at": "2026-12-05T17:32:38.252Z",

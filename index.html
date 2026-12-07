@@ -181,7 +181,7 @@
 
     var labels = imgs.map(function (_, i) { return '이미지 ' + (i + 1); });
     if (p.video && p.video.src) {
-      slides = '<div class="gallery__slide"><video controls playsinline preload="metadata" src="' + esc(p.video.src) + '" poster="' + esc(p.video.poster || '') + '" aria-label="' + esc(p.name + ' 16초 룩북 영상') + '">브라우저에서 영상을 지원하지 않습니다.</video></div>' + slides;
+      slides = '<div class="gallery__slide"><video controls playsinline preload="metadata" src="' + esc(p.video.src) + '" poster="' + esc(p.video.poster || '') + '" aria-label="' + esc(p.name + ' ' + (p.video.duration || 16) + '초 룩북 영상') + '">브라우저에서 영상을 지원하지 않습니다.</video></div>' + slides;
       labels.unshift('룩북 영상');
     }
     var dots = labels.length > 1 ? labels.map(function (label, i) {
@@ -238,13 +238,14 @@
         '<span class="btn__label">' + dot + esc(label) + "</span>" + ARROW + "</a>";
     }).join("");
 
-    if (!links.smartstore) {
+    if (!links.smartstore && !p.hide_pending_channels) {
       btn = '<button class="btn btn--solid" type="button" data-pending="1">' +
         '<span class="btn__label">스마트스토어에서 보기' + (price != null ? " · " + won(price) : "") + "</span>" + ARROW + "</button>" + btn;
     }
 
     var hint;
-    if (!links.smartstore) hint = "스마트스토어 직링크 연결 중입니다. 곧 바로 구매하실 수 있습니다.";
+    if (p.hide_pending_channels) hint = "색상·사이즈·현재 가격과 구매·배송 안내는 각 판매처에서 확인하세요.";
+    else if (!links.smartstore) hint = "스마트스토어 직링크 연결 중입니다. 곧 바로 구매하실 수 있습니다.";
     else if (active.length > 1) hint = "색상·사이즈·현재 가격과 구매·배송 안내는 각 판매처에서 확인하세요.";
     else hint = "구매·결제·배송은 스마트스토어에서 진행됩니다.";
 
@@ -280,7 +281,7 @@
           "<h2>" + esc(p.name) + (p.name_en ? "<span>" + esc(p.name_en) + "</span>" : "") + "</h2>" +
           attrsHTML(p) +
           '<div class="price">' +
-            '<span class="k">Smartstore Price</span>' +
+            '<span class="k">' + esc(p.price_label || 'Smartstore Price') + '</span>' +
             '<span class="v">' + won(price) + "</span>" +
           "</div>" +
           ctaHTML(p) +
