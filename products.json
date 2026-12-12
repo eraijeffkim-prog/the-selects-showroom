@@ -3,7 +3,13 @@
     "name": "THE SELECTS",
     "tagline": "GLOBAL MULTI-SHOP SELECTION",
     "location": "SEOUL",
-    "updated": "2026-12-07"
+    "updated": "2026-12-13",
+    "version": "2.0",
+    "tracking": {
+      "schema": "nt_* + utm_*",
+      "inbound": "쇼룸 주소의 nt_source를 그대로 이어받아 아웃링크에 붙인다",
+      "medium": "showroom"
+    }
   },
   "products": [
     {
@@ -69,7 +75,37 @@
         "후드베스트",
         "패딩조끼",
         "10호"
-      ]
+      ],
+      "price_status": "UNVERIFIED",
+      "price_checked_at": "2026-12-13",
+      "price_note": "스마트스토어 미등록 · 쇼룸 126,000원과 기록 79,900원 불일치 · 대표님 확인 전 가격 변경 금지",
+      "channel_status": {
+        "coupang": "ON_SALE",
+        "toss": "ON_SALE"
+      },
+      "public_id": "nepa-hooded-down-vest",
+      "channels": {
+        "smartstore": {
+          "state": "UNREGISTERED",
+          "live": false,
+          "checked_at": "2026-12-13T02:59:56+09:00"
+        },
+        "coupang": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-13T02:59:56+09:00",
+          "base_url": "https://www.coupang.com/vp/products/9840327304?vendorItemId=96274975703",
+          "url": "https://www.coupang.com/vp/products/9840327304?vendorItemId=96274975703&nt_source=showroom&nt_medium=showroom&nt_detail=nepa-hooded-down-vest&nt_keyword=card%3Acoupang&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Acoupang"
+        },
+        "toss": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-13T02:59:56+09:00",
+          "base_url": "https://toss.shopping/i/2755140983",
+          "url": "https://toss.shopping/i/2755140983?nt_source=showroom&nt_medium=showroom&nt_detail=nepa-hooded-down-vest&nt_keyword=card%3Atoss&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Atoss"
+        }
+      },
+      "status": "ON_SALE"
     },
     {
       "id": "699920",
@@ -119,7 +155,37 @@
         "후디",
         "조거",
         "기모"
-      ]
+      ],
+      "price_status": "MISMATCH",
+      "price_checked_at": "2026-12-13",
+      "price_note": "스마트스토어 실판매가 51,000원 (쇼룸 50,000원 표기와 1,000원 차이)",
+      "channel_status": {
+        "smartstore": "ON_SALE",
+        "coupang": "ON_SALE"
+      },
+      "public_id": "13910043387",
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-13T02:59:56+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13910043387",
+          "url": "https://smartstore.naver.com/eraitrading/products/13910043387?nt_source=showroom&nt_medium=showroom&nt_detail=13910043387&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        },
+        "coupang": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-13T02:59:56+09:00",
+          "base_url": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738",
+          "url": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738&nt_source=showroom&nt_medium=showroom&nt_detail=13910043387&nt_keyword=card%3Acoupang&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Acoupang"
+        },
+        "toss": {
+          "state": "UNREGISTERED",
+          "live": false,
+          "checked_at": "2026-12-13T02:59:56+09:00"
+        }
+      },
+      "status": "ON_SALE"
     },
     {
       "id": "691630",
@@ -169,7 +235,37 @@
         "후디",
         "조거",
         "기모"
-      ]
+      ],
+      "price_status": "MISMATCH",
+      "price_checked_at": "2026-12-13",
+      "price_note": "스마트스토어 실판매가 48,000원 (쇼룸 47,000원 표기와 1,000원 차이)",
+      "channel_status": {
+        "smartstore": "ON_SALE",
+        "coupang": "ON_SALE"
+      },
+      "public_id": "13910035317",
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-13T02:59:56+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13910035317",
+          "url": "https://smartstore.naver.com/eraitrading/products/13910035317?nt_source=showroom&nt_medium=showroom&nt_detail=13910035317&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        },
+        "coupang": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-13T02:59:56+09:00",
+          "base_url": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738",
+          "url": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738&nt_source=showroom&nt_medium=showroom&nt_detail=13910035317&nt_keyword=card%3Acoupang&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Acoupang"
+        },
+        "toss": {
+          "state": "UNREGISTERED",
+          "live": false,
+          "checked_at": "2026-12-13T02:59:56+09:00"
+        }
+      },
+      "status": "ON_SALE"
     },
     {
       "id": "13904807773",
@@ -252,7 +348,40 @@
         "여성패딩",
         "벨티드다운",
         "미드다운"
-      ]
+      ],
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-13",
+      "price_note": "스마트스토어 179,000원 · 판매중",
+      "channel_status": {
+        "smartstore": "ON_SALE",
+        "coupang": "ON_SALE",
+        "toss": "ON_SALE"
+      },
+      "public_id": "13904807773",
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-13T02:59:56+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13904807773",
+          "url": "https://smartstore.naver.com/eraitrading/products/13904807773?nt_source=showroom&nt_medium=showroom&nt_detail=13904807773&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        },
+        "coupang": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-13T02:59:56+09:00",
+          "base_url": "https://www.coupang.com/vp/products/9773740082?itemId=29257050242&vendorItemId=96275044652",
+          "url": "https://www.coupang.com/vp/products/9773740082?itemId=29257050242&vendorItemId=96275044652&nt_source=showroom&nt_medium=showroom&nt_detail=13904807773&nt_keyword=card%3Acoupang&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Acoupang"
+        },
+        "toss": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-13T02:59:56+09:00",
+          "base_url": "https://toss.shopping/i/2755136765",
+          "url": "https://toss.shopping/i/2755136765?nt_source=showroom&nt_medium=showroom&nt_detail=13904807773&nt_keyword=card%3Atoss&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Atoss"
+        }
+      },
+      "status": "ON_SALE"
     },
     {
       "id": "693078-692547",
@@ -353,7 +482,40 @@
         "src": "assets/693078-692547-lookbook-16s.mp4",
         "poster": "assets/693078-692547-lookbook-poster.jpg",
         "credit": "Music: Deck the Halls A — Kevin MacLeod (incompetech.com). 발췌·편집·페이드·음량 조정."
-      }
+      },
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-13",
+      "price_note": "스마트스토어 99,000원 · 판매중",
+      "channel_status": {
+        "smartstore": "ON_SALE",
+        "coupang": "ON_SALE",
+        "toss": "ON_SALE"
+      },
+      "public_id": "13912773850",
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-13T02:59:56+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13912773850",
+          "url": "https://smartstore.naver.com/eraitrading/products/13912773850?nt_source=showroom&nt_medium=showroom&nt_detail=13912773850&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        },
+        "coupang": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-13T02:59:56+09:00",
+          "base_url": "https://www.coupang.com/vp/products/9863883514?vendorItemId=96449536713",
+          "url": "https://www.coupang.com/vp/products/9863883514?vendorItemId=96449536713&nt_source=showroom&nt_medium=showroom&nt_detail=13912773850&nt_keyword=card%3Acoupang&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Acoupang"
+        },
+        "toss": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-13T02:59:56+09:00",
+          "base_url": "https://toss.shopping/i/2751114245",
+          "url": "https://toss.shopping/i/2751114245?nt_source=showroom&nt_medium=showroom&nt_detail=13912773850&nt_keyword=card%3Atoss&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Atoss"
+        }
+      },
+      "status": "ON_SALE"
     },
     {
       "id": "693338-692403",
@@ -447,7 +609,34 @@
       "video": {
         "src": "assets/693338-692403-lookbook-16s.mp4?v=rev8",
         "poster": "assets/693338-692403-lookbook-poster.jpg?v=rev8-2"
-      }
+      },
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-13",
+      "price_note": "스마트스토어 99,000원 · 판매중 · 3컬러",
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
+      "public_id": "13911560902",
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-13T02:59:56+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13911560902",
+          "url": "https://smartstore.naver.com/eraitrading/products/13911560902?nt_source=showroom&nt_medium=showroom&nt_detail=13911560902&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        },
+        "coupang": {
+          "state": "UNREGISTERED",
+          "live": false,
+          "checked_at": "2026-12-13T02:59:56+09:00"
+        },
+        "toss": {
+          "state": "UNREGISTERED",
+          "live": false,
+          "checked_at": "2026-12-13T02:59:56+09:00"
+        }
+      },
+      "status": "ON_SALE"
     },
     {
       "id": "692401",
@@ -528,7 +717,34 @@
         "여성아우터",
         "겨울점퍼",
         "애슬레저"
-      ]
+      ],
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-13",
+      "price_note": "스마트스토어 147,000원 · 판매중",
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
+      "public_id": "13906086100",
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-13T02:59:56+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13906086100",
+          "url": "https://smartstore.naver.com/eraitrading/products/13906086100?nt_source=showroom&nt_medium=showroom&nt_detail=13906086100&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        },
+        "coupang": {
+          "state": "UNREGISTERED",
+          "live": false,
+          "checked_at": "2026-12-13T02:59:56+09:00"
+        },
+        "toss": {
+          "state": "UNREGISTERED",
+          "live": false,
+          "checked_at": "2026-12-13T02:59:56+09:00"
+        }
+      },
+      "status": "ON_SALE"
     }
   ]
 }

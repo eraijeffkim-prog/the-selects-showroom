@@ -221,31 +221,73 @@
 
   var ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>';
 
+  /* ---------- 유입 추적 (V2.0) ----------
+     유튜브·클립에서 ?nt_source=yt|clip 으로 들어오면, 쇼룸의 모든 아웃링크에
+     같은 유입 채널을 nt_source/utm_source 로 이어 붙여 "어느 채널이 팔았는지" 남깁니다. */
+  var INBOUND = (function () {
+    var q = new URLSearchParams(window.location.search);
+    var src = q.get("nt_source") || q.get("utm_source") || "showroom";
+    var map = { yt: "youtube", clip: "naver_clip", ig: "instagram", th: "threads", showroom: "showroom" };
+    return { source: src, utm: map[src] || src };
+  })();
+
+  function withInbound(href, placement, detail) {
+    if (!href) return "";
+    try {
+      var u = new URL(href, window.location.href);
+      u.searchParams.set("nt_source", INBOUND.source);
+      u.searchParams.set("nt_medium", "showroom");
+      if (detail) u.searchParams.set("nt_detail", detail);
+      u.searchParams.set("nt_keyword", placement);
+      u.searchParams.set("utm_source", INBOUND.utm);
+      u.searchParams.set("utm_medium", "showroom");
+      u.searchParams.set("utm_campaign", "the_selects");
+      u.searchParams.set("utm_content", placement);
+      return u.toString();
+    } catch (e) { return href; }
+  }
+
+  function channelEntry(p, key) {
+    var detail = (p && (p.public_id || p.id)) || "";
+    var ch = p && p.channels && p.channels[key];
+    if (ch) {
+      if (!ch.live) return null;
+      var base = ch.url || ch.base_url;
+      return base ? { key: key, url: withInbound(base, "card:" + key, detail) } : null;
+    }
+    var fallback = p && p.links && p.links[key];
+    return fallback ? { key: key, url: withInbound(fallback, "card:" + key, detail) } : null;
+  }
+
   function activeChannels(p) {
-    var links = (p && p.links) || {};
-    return CHANNELS.filter(function (c) { return links[c.key]; });
+    return CHANNELS.map(function (c) { return channelEntry(p, c.key); })
+      .filter(function (x) { return !!x; })
+      .map(function (x) {
+        var meta = CHANNELS.filter(function (c) { return c.key === x.key; })[0];
+        return { key: x.key, url: x.url, label: meta.label, cls: meta.cls, primary: meta.primary };
+      });
   }
 
   function ctaHTML(p) {
-    var links = (p && p.links) || {};
     var price = priceOf(p);
     var active = activeChannels(p);
+    var hasSmart = active.some(function (c) { return c.key === "smartstore"; });
 
     var btn = active.map(function (c) {
       var label = c.primary && price != null ? c.label + " · " + won(price) : c.label;
       var dot = c.primary ? "" : '<i class="ch-dot" aria-hidden="true"></i>';
-      return '<a class="btn ' + c.cls + '" href="' + esc(links[c.key]) + '" target="_blank" rel="noopener noreferrer">' +
+      return '<a class="btn ' + c.cls + '" href="' + esc(c.url) + '" target="_blank" rel="noopener noreferrer">' +
         '<span class="btn__label">' + dot + esc(label) + "</span>" + ARROW + "</a>";
     }).join("");
 
-    if (!links.smartstore && !p.hide_pending_channels) {
+    if (!hasSmart && !p.hide_pending_channels) {
       btn = '<button class="btn btn--solid" type="button" data-pending="1">' +
         '<span class="btn__label">스마트스토어에서 보기' + (price != null ? " · " + won(price) : "") + "</span>" + ARROW + "</button>" + btn;
     }
 
     var hint;
     if (p.hide_pending_channels) hint = "색상·사이즈·현재 가격과 구매·배송 안내는 각 판매처에서 확인하세요.";
-    else if (!links.smartstore) hint = "스마트스토어 직링크 연결 중입니다. 곧 바로 구매하실 수 있습니다.";
+    else if (!hasSmart) hint = "스마트스토어 직링크 연결 중입니다. 곧 바로 구매하실 수 있습니다.";
     else if (active.length > 1) hint = "색상·사이즈·현재 가격과 구매·배송 안내는 각 판매처에서 확인하세요.";
     else hint = "구매·결제·배송은 스마트스토어에서 진행됩니다.";
 
@@ -280,10 +322,11 @@
           "</div>" +
           "<h2>" + esc(p.name) + (p.name_en ? "<span>" + esc(p.name_en) + "</span>" : "") + "</h2>" +
           attrsHTML(p) +
+          (price != null ?
           '<div class="price">' +
             '<span class="k">' + esc(p.price_label || 'Smartstore Price') + '</span>' +
             '<span class="v">' + won(price) + "</span>" +
-          "</div>" +
+          "</div>" : "") +
           ctaHTML(p) +
           (p.video && p.video.credit ? '<p class="video-credit">' + esc(p.video.credit) + ' <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></p>' : '') +
           specsHTML(p) +
@@ -387,7 +430,8 @@
     if (shop.updated) document.getElementById("updated").textContent = dateDot(shop.updated);
     if (shop.name) document.title = shop.name + " — Global Multi-Shop Selection";
 
-    state.products = sortNewest(Array.isArray(data.products) ? data.products : []);
+    state.products = sortNewest(Array.isArray(data.products) ? data.products : [])
+      .filter(function (p) { return !p.status || p.status === "ON_SALE"; });
 
     var initial = new URLSearchParams(window.location.search).get("q")
       || (window.location.hash ? decodeURIComponent(window.location.hash.replace(/^#/, "")) : "");

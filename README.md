@@ -86,3 +86,44 @@ python3 -m http.server 8000
 
 `?q=692401` 처럼 URL로 바로 필터할 수 있습니다(예: `https://eraijeffkim-prog.github.io/the-selects-showroom/?q=692401`).
 카드의 상품코드를 탭해도 같은 검색이 걸립니다.
+
+## V2.0 — 채널 버튼·클릭 추적 (2026-12-13)
+
+대표님 2026-12-13 01:43 확정 개편에 따라 쇼룸을 **유튜브 1 + 네이버 클립 1** 유입의 착지점으로 정비했습니다.
+
+### 1) 실제 판매 중인 채널 버튼만 노출
+
+`products.json`의 각 상품에 `channels` 블록이 있습니다.
+
+```json
+"channels": {
+  "smartstore": { "state": "ON_SALE", "live": true, "url": "https://...", "base_url": "https://...", "checked_at": "..." },
+  "coupang":    { "state": "UNREGISTERED", "live": false },
+  "toss":       { "state": "ON_SALE", "live": true, "url": "https://..." }
+}
+```
+
+- `live: true`인 채널만 버튼이 그려집니다. `SOLD_OUT`·`UNREGISTERED`는 자동으로 숨습니다.
+- 상품 단위 `status`가 `ON_SALE`이 아니면 목록에서 제외됩니다.
+- `channels`가 없는 옛 상품은 `links` 기준으로 동작합니다(하위 호환).
+
+### 2) 유입 채널 이어받기 (nt_source / UTM)
+
+유튜브·클립 프로필에서 쇼룸으로 올 때 `?nt_source=yt` 또는 `?nt_source=clip`을 붙입니다.
+쇼룸은 그 값을 읽어 **스마트스토어·쿠팡·토스 아웃링크에 그대로 이어 붙입니다.**
+
+```
+?nt_source=yt
+→ https://smartstore.naver.com/eraitrading/products/13911560902
+   ?nt_source=yt&nt_medium=showroom&nt_detail=13911560902&nt_keyword=card:smartstore
+   &utm_source=youtube&utm_medium=showroom&utm_campaign=the_selects&utm_content=card:smartstore
+```
+
+- `nt_source`는 최초 유입 채널(`yt`·`clip`), `nt_medium`은 `showroom`(쇼룸 경유)입니다.
+- `nt_detail`은 스마트스토어 상품번호(또는 영문 slug)입니다. **6자리 품번은 공개 URL에 쓰지 않습니다.**
+- 쿠팡·토스는 `utm_*`로 같은 값을 남깁니다(플랫폼이 지원하는 표준 파라미터).
+
+### 3) 상품 상태·가격 점검 필드
+
+`price_status`(`VERIFIED`·`MISMATCH`·`UNVERIFIED`), `price_checked_at`, `price_note`를 기록합니다.
+가격은 **대표님 확인 없이 바꾸지 않습니다** — 표기와 실판매가가 다르면 `MISMATCH`로 남기고 보고합니다.
