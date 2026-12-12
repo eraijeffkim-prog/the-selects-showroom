@@ -406,7 +406,8 @@
     clearEl.classList.toggle("on", !!v);
     var url = new URL(window.location.href);
     if (v) url.searchParams.set("q", v); else url.searchParams.delete("q");
-    try { history.replaceState(null, "", url.pathname + (v ? "?q=" + encodeURIComponent(v) : "") + url.hash); } catch (e) {}
+    /* 유입 추적 파라미터(nt_source·utm_*)는 주소에 남긴다 — 새로고침·공유해도 채널 귀속이 유지된다. */
+    try { history.replaceState(null, "", url.pathname + (url.search || "") + url.hash); } catch (e) {}
     render();
   }
 
