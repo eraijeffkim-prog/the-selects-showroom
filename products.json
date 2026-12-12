@@ -88,19 +88,19 @@
         "smartstore": {
           "state": "UNREGISTERED",
           "live": false,
-          "checked_at": "2026-12-13T02:59:56+09:00"
+          "checked_at": "2026-12-13T03:01:55+09:00"
         },
         "coupang": {
           "state": "ON_SALE",
           "live": true,
-          "checked_at": "2026-12-13T02:59:56+09:00",
+          "checked_at": "2026-12-13T03:01:55+09:00",
           "base_url": "https://www.coupang.com/vp/products/9840327304?vendorItemId=96274975703",
           "url": "https://www.coupang.com/vp/products/9840327304?vendorItemId=96274975703&nt_source=showroom&nt_medium=showroom&nt_detail=nepa-hooded-down-vest&nt_keyword=card%3Acoupang&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Acoupang"
         },
         "toss": {
           "state": "ON_SALE",
           "live": true,
-          "checked_at": "2026-12-13T02:59:56+09:00",
+          "checked_at": "2026-12-13T03:01:55+09:00",
           "base_url": "https://toss.shopping/i/2755140983",
           "url": "https://toss.shopping/i/2755140983?nt_source=showroom&nt_medium=showroom&nt_detail=nepa-hooded-down-vest&nt_keyword=card%3Atoss&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Atoss"
         }
@@ -168,21 +168,21 @@
         "smartstore": {
           "state": "ON_SALE",
           "live": true,
-          "checked_at": "2026-12-13T02:59:56+09:00",
+          "checked_at": "2026-12-13T03:01:55+09:00",
           "base_url": "https://smartstore.naver.com/eraitrading/products/13910043387",
           "url": "https://smartstore.naver.com/eraitrading/products/13910043387?nt_source=showroom&nt_medium=showroom&nt_detail=13910043387&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
         },
         "coupang": {
           "state": "ON_SALE",
           "live": true,
-          "checked_at": "2026-12-13T02:59:56+09:00",
+          "checked_at": "2026-12-13T03:01:55+09:00",
           "base_url": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738",
           "url": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738&nt_source=showroom&nt_medium=showroom&nt_detail=13910043387&nt_keyword=card%3Acoupang&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Acoupang"
         },
         "toss": {
           "state": "UNREGISTERED",
           "live": false,
-          "checked_at": "2026-12-13T02:59:56+09:00"
+          "checked_at": "2026-12-13T03:01:55+09:00"
         }
       },
       "status": "ON_SALE"
@@ -248,21 +248,21 @@
         "smartstore": {
           "state": "ON_SALE",
           "live": true,
-          "checked_at": "2026-12-13T02:59:56+09:00",
+          "checked_at": "2026-12-13T03:01:55+09:00",
           "base_url": "https://smartstore.naver.com/eraitrading/products/13910035317",
           "url": "https://smartstore.naver.com/eraitrading/products/13910035317?nt_source=showroom&nt_medium=showroom&nt_detail=13910035317&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
         },
         "coupang": {
           "state": "ON_SALE",
           "live": true,
-          "checked_at": "2026-12-13T02:59:56+09:00",
+          "checked_at": "2026-12-13T03:01:55+09:00",
           "base_url": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738",
           "url": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738&nt_source=showroom&nt_medium=showroom&nt_detail=13910035317&nt_keyword=card%3Acoupang&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Acoupang"
         },
         "toss": {
           "state": "UNREGISTERED",
           "live": false,
-          "checked_at": "2026-12-13T02:59:56+09:00"
+          "checked_at": "2026-12-13T03:01:55+09:00"
         }
       },
       "status": "ON_SALE"
@@ -362,21 +362,21 @@
         "smartstore": {
           "state": "ON_SALE",
           "live": true,
-          "checked_at": "2026-12-13T02:59:56+09:00",
+          "checked_at": "2026-12-13T03:01:55+09:00",
           "base_url": "https://smartstore.naver.com/eraitrading/products/13904807773",
           "url": "https://smartstore.naver.com/eraitrading/products/13904807773?nt_source=showroom&nt_medium=showroom&nt_detail=13904807773&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
         },
         "coupang": {
           "state": "ON_SALE",
           "live": true,
-          "checked_at": "2026-12-13T02:59:56+09:00",
+          "checked_at": "2026-12-13T03:01:55+09:00",
           "base_url": "https://www.coupang.com/vp/products/9773740082?itemId=29257050242&vendorItemId=96275044652",
           "url": "https://www.coupang.com/vp/products/9773740082?itemId=29257050242&vendorItemId=96275044652&nt_source=showroom&nt_medium=showroom&nt_detail=13904807773&nt_keyword=card%3Acoupang&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Acoupang"
         },
         "toss": {
           "state": "ON_SALE",
           "live": true,
-          "checked_at": "2026-12-13T02:59:56+09:00",
+          "checked_at": "2026-12-13T03:01:55+09:00",
           "base_url": "https://toss.shopping/i/2755136765",
           "url": "https://toss.shopping/i/2755136765?nt_source=showroom&nt_medium=showroom&nt_detail=13904807773&nt_keyword=card%3Atoss&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Atoss"
         }
@@ -496,21 +496,21 @@
         "smartstore": {
           "state": "ON_SALE",
           "live": true,
-          "checked_at": "2026-12-13T02:59:56+09:00",
+          "checked_at": "2026-12-13T03:01:55+09:00",
           "base_url": "https://smartstore.naver.com/eraitrading/products/13912773850",
           "url": "https://smartstore.naver.com/eraitrading/products/13912773850?nt_source=showroom&nt_medium=showroom&nt_detail=13912773850&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
         },
         "coupang": {
           "state": "ON_SALE",
           "live": true,
-          "checked_at": "2026-12-13T02:59:56+09:00",
+          "checked_at": "2026-12-13T03:01:55+09:00",
           "base_url": "https://www.coupang.com/vp/products/9863883514?vendorItemId=96449536713",
           "url": "https://www.coupang.com/vp/products/9863883514?vendorItemId=96449536713&nt_source=showroom&nt_medium=showroom&nt_detail=13912773850&nt_keyword=card%3Acoupang&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Acoupang"
         },
         "toss": {
           "state": "ON_SALE",
           "live": true,
-          "checked_at": "2026-12-13T02:59:56+09:00",
+          "checked_at": "2026-12-13T03:01:55+09:00",
           "base_url": "https://toss.shopping/i/2751114245",
           "url": "https://toss.shopping/i/2751114245?nt_source=showroom&nt_medium=showroom&nt_detail=13912773850&nt_keyword=card%3Atoss&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Atoss"
         }
@@ -621,19 +621,19 @@
         "smartstore": {
           "state": "ON_SALE",
           "live": true,
-          "checked_at": "2026-12-13T02:59:56+09:00",
+          "checked_at": "2026-12-13T03:01:55+09:00",
           "base_url": "https://smartstore.naver.com/eraitrading/products/13911560902",
           "url": "https://smartstore.naver.com/eraitrading/products/13911560902?nt_source=showroom&nt_medium=showroom&nt_detail=13911560902&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
         },
         "coupang": {
           "state": "UNREGISTERED",
           "live": false,
-          "checked_at": "2026-12-13T02:59:56+09:00"
+          "checked_at": "2026-12-13T03:01:55+09:00"
         },
         "toss": {
           "state": "UNREGISTERED",
           "live": false,
-          "checked_at": "2026-12-13T02:59:56+09:00"
+          "checked_at": "2026-12-13T03:01:55+09:00"
         }
       },
       "status": "ON_SALE"
@@ -729,19 +729,19 @@
         "smartstore": {
           "state": "ON_SALE",
           "live": true,
-          "checked_at": "2026-12-13T02:59:56+09:00",
+          "checked_at": "2026-12-13T03:01:55+09:00",
           "base_url": "https://smartstore.naver.com/eraitrading/products/13906086100",
           "url": "https://smartstore.naver.com/eraitrading/products/13906086100?nt_source=showroom&nt_medium=showroom&nt_detail=13906086100&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
         },
         "coupang": {
           "state": "UNREGISTERED",
           "live": false,
-          "checked_at": "2026-12-13T02:59:56+09:00"
+          "checked_at": "2026-12-13T03:01:55+09:00"
         },
         "toss": {
           "state": "UNREGISTERED",
           "live": false,
-          "checked_at": "2026-12-13T02:59:56+09:00"
+          "checked_at": "2026-12-13T03:01:55+09:00"
         }
       },
       "status": "ON_SALE"
