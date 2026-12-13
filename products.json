@@ -138,7 +138,7 @@
         "S/M",
         "M/L"
       ],
-      "price": 50000,
+      "price": 51000,
       "links": {
         "smartstore": "https://smartstore.naver.com/eraitrading/products/13910043387",
         "coupang": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738"
@@ -156,9 +156,9 @@
         "조거",
         "기모"
       ],
-      "price_status": "MISMATCH",
+      "price_status": "VERIFIED",
       "price_checked_at": "2026-12-13",
-      "price_note": "스마트스토어 실판매가 51,000원 (쇼룸 50,000원 표기와 1,000원 차이)",
+      "price_note": "스마트스토어 51,000원 · 2026-12-13 실측 일치",
       "channel_status": {
         "smartstore": "ON_SALE",
         "coupang": "ON_SALE"
@@ -218,7 +218,7 @@
         "S/M",
         "M/L"
       ],
-      "price": 47000,
+      "price": 48000,
       "links": {
         "smartstore": "https://smartstore.naver.com/eraitrading/products/13910035317",
         "coupang": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738"
@@ -236,9 +236,9 @@
         "조거",
         "기모"
       ],
-      "price_status": "MISMATCH",
+      "price_status": "VERIFIED",
       "price_checked_at": "2026-12-13",
-      "price_note": "스마트스토어 실판매가 48,000원 (쇼룸 47,000원 표기와 1,000원 차이)",
+      "price_note": "스마트스토어 48,000원 · 2026-12-13 실측 일치",
       "channel_status": {
         "smartstore": "ON_SALE",
         "coupang": "ON_SALE"
