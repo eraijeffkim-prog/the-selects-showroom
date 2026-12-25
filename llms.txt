@@ -1,0 +1,29 @@
+# THE SELECTS
+
+> 글로벌 브랜드 아우터·데일리 웨어를 엄선해 소개하는 서울 기반 멀티숍 셀렉션 쇼룸입니다. 모든 상품의 구매·배송·교환은 네이버 스마트스토어 공식 스토어 링크에서 진행됩니다.
+
+실시간 상품 가격·재고 기준일: 2026-12-25
+
+## 주요 상품
+
+- [게스 남성 후드 바머 재킷 코튼 퀼팅 겨울 항공점퍼 블루종](https://smartstore.naver.com/eraitrading/products/13960656473): 게스 · 109,900원 · 소재: 겉감 - 폴리에스터 100% / 안감 - 폴리에스터 100% / 후드 - 면 77%, 폴리에스터 23% / 충전재 - 폴리에스터 100% / 색상: 블랙, 다크그레이, 카키
+- [푸마 여성 프리마로프트 패딩 재킷](https://smartstore.naver.com/eraitrading/products/13970080287): 푸마 · 109,900원 · 소재: 겉감: 나일론 100% / 안감: 폴리에스터 100% / 충전재: 폴리에스터 100% / 색상: 블랙, 라이트그레이, 아이보리
+- [컬럼비아 남성 후드 다운 재킷](https://smartstore.naver.com/eraitrading/products/13970086099): 컬럼비아 · 109,000원 · 소재: 겉감 표면·이면: 폴리에스터 100% / 안감: 폴리에스터 100% / 충전재: 오리솜털 80%, 오리깃털 20% / 색상: 블랙, 스톤그린, 네이비
+- [컬럼비아 남성 하이브리드 재킷](https://smartstore.naver.com/eraitrading/products/13970072752): 컬럼비아 · 84,900원 · 소재: 겉감1·2: 폴리에스터 100% / 충전재: 폴리에스터 100% / 안감1·2: 폴리에스터 100% / 색상: 다크네이비, 차콜, 블랙
+- [아이더 남성 하이브리드 패딩 재킷](https://smartstore.naver.com/eraitrading/products/13969559395): 아이더 · 109,900원 · 소재: 겉감1·2: 폴리에스터 100% / 안감1: 나일론 100%, 안감2: 폴리에스터 100% / 충전재: 폴리에스터 100% / 색상: 그레이, 블랙, 네이비
+- [푸마 여성 마이크로 플리스 팬츠](https://smartstore.naver.com/eraitrading/products/13906081710): 푸마 · 45,000원 · 소재: 겉감 - 폴리에스터 100% / 색상: 블랙, 아이보리, 브라운
+- [케네스콜 남성 보아 본딩 청바지 스판 겨울 데님](https://smartstore.naver.com/eraitrading/products/13965098520): 케네스콜 · 54,900원 · 소재: 겉감 - 면 72%, 폴리에스터 25%, 폴리우레탄 3% / 안감 - 폴리에스터 100% / 색상: 다크인디고, 미드인디고, 블랙
+- [네파 여성 벨티드 숄 후드 미드 구스다운 재킷](https://smartstore.naver.com/eraitrading/products/13904807773): 네파 · 179,000원 · 소재: 겉감 - 나일론 100%, 안감 - 나일론 100%, 주머니 안감 - 폴리에스터 100%, 충전재 - 거위솜털 80%, 거위깃털 20% / 색상: 블랙, 브라운, 그레이쉬 베이지
+- [LAP 여성 기모 부클 레터링 루즈핏 후드티](https://smartstore.naver.com/eraitrading/products/13910043387): LAP · 51,000원 · 소재: 면 51%, 폴리에스터 49% / 색상: 차콜 그레이, 그레이 멜란지, 오트밀 멜란지
+- [랩 LAP 여성 기모 조거 팬츠 허리밴딩](https://smartstore.naver.com/eraitrading/products/13910035317): LAP · 48,000원 · 소재: 면 51%, 폴리에스터 49% / 색상: 차콜 그레이, 그레이 멜란지, 오트밀 멜란지
+
+## 채널
+
+- [THE SELECTS 스마트스토어 전체](https://smartstore.naver.com/eraitrading): 전 상품 확인 및 주문
+- [THE SELECTS 남성관](https://smartstore.naver.com/eraitrading/category/50000169?cp=1): 남성 아우터·데님·데일리 웨어
+- [THE SELECTS 여성관](https://smartstore.naver.com/eraitrading/category/50000167?cp=1): 여성 아우터·플리스·데일리 웨어
+- [THE SELECTS 쇼룸](https://eraijeffkim-prog.github.io/the-selects-showroom/): 브랜드 셀렉션 카탈로그
+
+## 문의
+
+- 상품 사이즈·재고·배송 문의는 스마트스토어 내 네이버 톡톡을 이용해 주세요.
