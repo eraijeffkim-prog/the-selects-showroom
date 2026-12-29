@@ -3,8 +3,9 @@
     "name": "THE SELECTS",
     "tagline": "GLOBAL MULTI-SHOP SELECTION",
     "location": "SEOUL",
-    "updated": "2026-12-13",
-    "version": "2.0",
+    "updated": "2026-12-30",
+    "version": "2.1",
+    "numbering": "short_no_sequential_from_11",
     "tracking": {
       "schema": "nt_* + utm_*",
       "inbound": "쇼룸 주소의 nt_source를 그대로 이어받아 아웃링크에 붙인다",
@@ -13,31 +14,958 @@
   },
   "products": [
     {
-      "id": "692501",
-      "added_at": "2026-12-07T11:52:41.146315+09:00",
-      "brand": "NEPA",
-      "name": "네파 여성 덕다운 후드 베스트",
-      "name_en": "Women's Hooded Duck Down Vest",
-      "code": "692501",
-      "badge": "THE SELECTS 10",
+      "id": "no-11",
+      "short_no": "11",
+      "display_no": "No.11",
+      "code": "No.11",
+      "public_id": "13981430807",
+      "badge": "No.11",
+      "added_at": "2026-12-30T04:30:31+09:00",
+      "brand": "SKECHERS",
+      "name": "스케쳐스 남성 글라이드 라이트 프로 핸즈프리 워킹화",
+      "gender": "men",
       "images": [
         {
-          "src": "assets/692501-bk.jpg",
-          "alt": "네파 여성 덕다운 후드 베스트 - 블랙"
+          "src": "https://shop-phinf.pstatic.net/20261228_6/179845836348920wQY_JPEG/51172675599819698_836174641.jpg",
+          "alt": "스케쳐스 남성 글라이드 라이트 프로 핸즈프리 워킹화 대표 이미지"
         },
         {
-          "src": "assets/692501-lb.jpg",
-          "alt": "네파 여성 덕다운 후드 베스트 - 라이트 베이지"
+          "src": "https://shop-phinf.pstatic.net/20261228_179/1798458364614shJRn_JPEG/23426181289471835_1310246600.jpg",
+          "alt": "스케쳐스 남성 글라이드 라이트 프로 핸즈프리 워킹화 상세 이미지 1"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261228_30/1798458365752xmbjh_JPEG/21511446536849682_535427064.jpg",
+          "alt": "스케쳐스 남성 글라이드 라이트 프로 핸즈프리 워킹화 상세 이미지 2"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261228_157/1798458367039M6lyg_JPEG/27720819355463228_1909411221.jpg",
+          "alt": "스케쳐스 남성 글라이드 라이트 프로 핸즈프리 워킹화 상세 이미지 3"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261228_250/17984583683041dwXa_JPEG/8936157210880990_1726238666.jpg",
+          "alt": "스케쳐스 남성 글라이드 라이트 프로 핸즈프리 워킹화 상세 이미지 4"
+        }
+      ],
+      "colors": [
+        {
+          "name": "브라운",
+          "hex": "#533830"
+        },
+        {
+          "name": "블랙",
+          "hex": "#141414"
+        }
+      ],
+      "sizes": [
+        "260mm",
+        "265mm",
+        "270mm",
+        "275mm",
+        "280mm"
+      ],
+      "price": 71900,
+      "price_label": "Smartstore Price",
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-30",
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13981430807"
+      },
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-30T04:30:31+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13981430807",
+          "url": "https://smartstore.naver.com/eraitrading/products/13981430807?nt_source=showroom&nt_medium=showroom&nt_detail=13981430807&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        }
+      },
+      "specs": [
+        {
+          "label": "상품 번호",
+          "value": "No.11"
+        },
+        {
+          "label": "판매 상태",
+          "value": "스마트스토어 판매중 (2026-12-30 확인)"
+        },
+        {
+          "label": "카테고리",
+          "value": "MEN"
+        },
+        {
+          "label": "색상",
+          "value": "브라운 · 블랙"
+        },
+        {
+          "label": "사이즈",
+          "value": "260mm · 265mm · 270mm · 275mm · 280mm"
+        }
+      ],
+      "note": "모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 실시간 옵션·재고·가격은 스마트스토어에서 확인해 주세요.",
+      "keywords": [
+        "11",
+        "No.11",
+        "11번",
+        "SKECHERS",
+        "스케쳐스",
+        "핸즈프리",
+        "워킹화",
+        "남성운동화"
+      ],
+      "status": "ON_SALE"
+    },
+    {
+      "id": "no-12",
+      "short_no": "12",
+      "display_no": "No.12",
+      "code": "No.12",
+      "public_id": "13972707795",
+      "badge": "No.12",
+      "added_at": "2026-12-30T04:30:31+09:00",
+      "brand": "NEPA",
+      "name": "네파 여성 테이퍼드 하이킹 팬츠",
+      "gender": "women",
+      "images": [
+        {
+          "src": "https://shop-phinf.pstatic.net/20261224_133/1798044650890pDLLh_JPEG/23336883947319491_1617842252.jpg",
+          "alt": "네파 여성 테이퍼드 하이킹 팬츠 대표 이미지"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261224_192/1798044652068C1bJt_JPEG/89230831865877252_1430910687.jpg",
+          "alt": "네파 여성 테이퍼드 하이킹 팬츠 상세 이미지 1"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261224_86/1798044653251YWOrN_JPEG/123955797786293523_2100297965.jpg",
+          "alt": "네파 여성 테이퍼드 하이킹 팬츠 상세 이미지 2"
+        }
+      ],
+      "colors": [],
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "price": 65000,
+      "price_label": "Smartstore Price",
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-30",
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13972707795"
+      },
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-30T04:30:31+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13972707795",
+          "url": "https://smartstore.naver.com/eraitrading/products/13972707795?nt_source=showroom&nt_medium=showroom&nt_detail=13972707795&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        }
+      },
+      "specs": [
+        {
+          "label": "상품 번호",
+          "value": "No.12"
+        },
+        {
+          "label": "판매 상태",
+          "value": "스마트스토어 판매중 (2026-12-30 확인)"
+        },
+        {
+          "label": "카테고리",
+          "value": "WOMEN"
+        },
+        {
+          "label": "사이즈",
+          "value": "S · M"
+        }
+      ],
+      "note": "모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 실시간 옵션·재고·가격은 스마트스토어에서 확인해 주세요.",
+      "keywords": [
+        "12",
+        "No.12",
+        "12번",
+        "NEPA",
+        "네파",
+        "하이킹팬츠",
+        "여성등산바지",
+        "테이퍼드팬츠"
+      ],
+      "status": "ON_SALE"
+    },
+    {
+      "id": "no-13",
+      "short_no": "13",
+      "display_no": "No.13",
+      "code": "No.13",
+      "public_id": "13974229574",
+      "badge": "No.13",
+      "added_at": "2026-12-30T04:30:31+09:00",
+      "brand": "FITFLOP",
+      "name": "핏플랍 F 모드 플로우 청키 니트 트레이너",
+      "gender": "women",
+      "images": [
+        {
+          "src": "https://shop-phinf.pstatic.net/20261224_144/1798110837332mAfen_JPEG/8588626257074354_633823814.jpg",
+          "alt": "핏플랍 F 모드 플로우 청키 니트 트레이너 대표 이미지"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261224_144/1798110838563MtrFI_JPEG/89297018366080669_838260215.jpg",
+          "alt": "핏플랍 F 모드 플로우 청키 니트 트레이너 상세 이미지 1"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261224_267/1798110839716CW0BF_JPEG/23403072756499189_1855641168.jpg",
+          "alt": "핏플랍 F 모드 플로우 청키 니트 트레이너 상세 이미지 2"
+        }
+      ],
+      "colors": [],
+      "sizes": [
+        "UK3(225mm~230mm)",
+        "UK4(235mm~240mm)",
+        "UK5(245mm)",
+        "UK6(250mm)"
+      ],
+      "price": 128900,
+      "price_label": "Smartstore Price",
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-30",
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13974229574"
+      },
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-30T04:30:31+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13974229574",
+          "url": "https://smartstore.naver.com/eraitrading/products/13974229574?nt_source=showroom&nt_medium=showroom&nt_detail=13974229574&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        }
+      },
+      "specs": [
+        {
+          "label": "상품 번호",
+          "value": "No.13"
+        },
+        {
+          "label": "판매 상태",
+          "value": "스마트스토어 판매중 (2026-12-30 확인)"
+        },
+        {
+          "label": "카테고리",
+          "value": "WOMEN"
+        },
+        {
+          "label": "사이즈",
+          "value": "UK3(225mm~230mm) · UK4(235mm~240mm) · UK5(245mm) · UK6(250mm)"
+        }
+      ],
+      "note": "모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 실시간 옵션·재고·가격은 스마트스토어에서 확인해 주세요.",
+      "keywords": [
+        "13",
+        "No.13",
+        "13번",
+        "FITFLOP",
+        "핏플랍",
+        "청키스니커즈",
+        "니트트레이너",
+        "여성운동화"
+      ],
+      "status": "ON_SALE"
+    },
+    {
+      "id": "no-14",
+      "short_no": "14",
+      "display_no": "No.14",
+      "code": "No.14",
+      "public_id": "13965098520",
+      "badge": "No.14",
+      "added_at": "2026-12-30T04:30:31+09:00",
+      "brand": "KENNETH COLE",
+      "name": "케네스콜 남성 보아 본딩 청바지 스판 겨울 데님",
+      "gender": "men",
+      "images": [
+        {
+          "src": "https://shop-phinf.pstatic.net/20261221_230/1797853156037zlQj8_JPEG/77248951142907409_1438876345.jpg",
+          "alt": "케네스콜 남성 보아 본딩 청바지 스판 겨울 데님 대표 이미지"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261221_206/1797853163051Ljp97_JPEG/131985962172324619_1783973426.jpg",
+          "alt": "케네스콜 남성 보아 본딩 청바지 스판 겨울 데님 상세 이미지 1"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261221_278/1797853170055fblr6_JPEG/129187587576422969_1833459523.jpg",
+          "alt": "케네스콜 남성 보아 본딩 청바지 스판 겨울 데님 상세 이미지 2"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261221_110/1797853157634Ivaxw_JPEG/28627105785534451_131884113.jpg",
+          "alt": "케네스콜 남성 보아 본딩 청바지 스판 겨울 데님 상세 이미지 3"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261221_174/1797853164707TXJx3_JPEG/131985963804440836_1821525032.jpg",
+          "alt": "케네스콜 남성 보아 본딩 청바지 스판 겨울 데님 상세 이미지 4"
+        }
+      ],
+      "colors": [
+        {
+          "name": "다크인디고",
+          "hex": "#2b3e5c"
+        },
+        {
+          "name": "미드인디고",
+          "hex": "#2b3e5c"
+        },
+        {
+          "name": "블랙",
+          "hex": "#141414"
+        }
+      ],
+      "sizes": [
+        "78cm(30)",
+        "82cm(32)",
+        "86cm(34)",
+        "90cm(36)"
+      ],
+      "price": 65000,
+      "price_label": "Smartstore Price",
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-30",
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13965098520"
+      },
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-30T04:30:31+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13965098520",
+          "url": "https://smartstore.naver.com/eraitrading/products/13965098520?nt_source=showroom&nt_medium=showroom&nt_detail=13965098520&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        }
+      },
+      "specs": [
+        {
+          "label": "상품 번호",
+          "value": "No.14"
+        },
+        {
+          "label": "판매 상태",
+          "value": "스마트스토어 판매중 (2026-12-30 확인)"
+        },
+        {
+          "label": "카테고리",
+          "value": "MEN"
+        },
+        {
+          "label": "색상",
+          "value": "다크인디고 · 미드인디고 · 블랙"
+        },
+        {
+          "label": "사이즈",
+          "value": "78cm(30) · 82cm(32) · 86cm(34) · 90cm(36)"
+        }
+      ],
+      "note": "모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 실시간 옵션·재고·가격은 스마트스토어에서 확인해 주세요.",
+      "keywords": [
+        "14",
+        "No.14",
+        "14번",
+        "KENNETH COLE",
+        "케네스콜",
+        "겨울청바지",
+        "보아본딩",
+        "남성데님"
+      ],
+      "status": "ON_SALE"
+    },
+    {
+      "id": "no-15",
+      "short_no": "15",
+      "display_no": "No.15",
+      "code": "No.15",
+      "public_id": "13906075772",
+      "badge": "No.15",
+      "added_at": "2026-12-30T04:30:31+09:00",
+      "brand": "JEEP",
+      "name": "Jeep 남성 그래픽 긴소매 스웨트셔츠",
+      "gender": "men",
+      "images": [
+        {
+          "src": "https://shop-phinf.pstatic.net/20261228_224/17983867842783Q7fL_JPEG/132519755416527616_1924069966.jpg",
+          "alt": "Jeep 남성 그래픽 긴소매 스웨트셔츠 대표 이미지"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261228_78/1798386785789CSz5w_JPEG/132519650923319783_718727745.jpg",
+          "alt": "Jeep 남성 그래픽 긴소매 스웨트셔츠 상세 이미지 1"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261228_76/1798386787209IE4El_JPEG/23679020263424874_806826065.jpg",
+          "alt": "Jeep 남성 그래픽 긴소매 스웨트셔츠 상세 이미지 2"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261228_115/1798386788630SvOmo_JPEG/49959425752748792_1698191657.jpg",
+          "alt": "Jeep 남성 그래픽 긴소매 스웨트셔츠 상세 이미지 3"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261228_207/1798386790141lpSO8_JPEG/132519655279369862_1133504561.jpg",
+          "alt": "Jeep 남성 그래픽 긴소매 스웨트셔츠 상세 이미지 4"
         }
       ],
       "colors": [
         {
           "name": "블랙",
-          "hex": "#181818"
+          "hex": "#141414"
         },
         {
-          "name": "라이트 베이지",
-          "hex": "#d8cfbd"
+          "name": "다크 멜란지 그레이",
+          "hex": "#8b8d91"
+        },
+        {
+          "name": "라이트 멜란지 그레이",
+          "hex": "#8b8d91"
+        }
+      ],
+      "sizes": [
+        "M(95)",
+        "L(100)",
+        "XL(105)",
+        "XXL(110)"
+      ],
+      "price": 42000,
+      "price_label": "Smartstore Price",
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-30",
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13906075772"
+      },
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-30T04:30:31+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13906075772",
+          "url": "https://smartstore.naver.com/eraitrading/products/13906075772?nt_source=showroom&nt_medium=showroom&nt_detail=13906075772&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        }
+      },
+      "specs": [
+        {
+          "label": "상품 번호",
+          "value": "No.15"
+        },
+        {
+          "label": "판매 상태",
+          "value": "스마트스토어 판매중 (2026-12-30 확인)"
+        },
+        {
+          "label": "카테고리",
+          "value": "MEN"
+        },
+        {
+          "label": "색상",
+          "value": "블랙 · 다크 멜란지 그레이 · 라이트 멜란지 그레이"
+        },
+        {
+          "label": "사이즈",
+          "value": "M(95) · L(100) · XL(105) · XXL(110)"
+        }
+      ],
+      "note": "모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 실시간 옵션·재고·가격은 스마트스토어에서 확인해 주세요.",
+      "keywords": [
+        "15",
+        "No.15",
+        "15번",
+        "JEEP",
+        "지프",
+        "Jeep",
+        "맨투맨",
+        "스웨트셔츠"
+      ],
+      "status": "ON_SALE"
+    },
+    {
+      "id": "no-16",
+      "short_no": "16",
+      "display_no": "No.16",
+      "code": "No.16",
+      "public_id": "13966447160",
+      "badge": "No.16",
+      "added_at": "2026-12-30T04:30:31+09:00",
+      "brand": "CODEGRAPHY",
+      "name": "코드그라피 CGP 플리스 후드티",
+      "gender": "men",
+      "images": [
+        {
+          "src": "https://shop-phinf.pstatic.net/20261221_242/1797852805939L0K0p_JPEG/81681796823378797_840474624.jpg",
+          "alt": "코드그라피 CGP 플리스 후드티 대표 이미지"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261221_192/1797849369714xBDT7_JPEG/7754013844394164_723337030.jpg",
+          "alt": "코드그라피 CGP 플리스 후드티 상세 이미지 1"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261221_122/1797852819249l9Dbu_JPEG/22755979168977385_1570964502.jpg",
+          "alt": "코드그라피 CGP 플리스 후드티 상세 이미지 2"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261221_20/1797849363994WixzE_JPEG/20604790745220982_155282688.jpg",
+          "alt": "코드그라피 CGP 플리스 후드티 상세 이미지 3"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261221_84/1797849371351F07nG_JPEG/7754015466967913_625298433.jpg",
+          "alt": "코드그라피 CGP 플리스 후드티 상세 이미지 4"
+        }
+      ],
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#141414"
+        },
+        {
+          "name": "그린",
+          "hex": "#2f5741"
+        },
+        {
+          "name": "헤더그레이",
+          "hex": "#8b8d91"
+        }
+      ],
+      "sizes": [
+        "S(95)",
+        "M(100)",
+        "L(105)",
+        "XL(110)"
+      ],
+      "price": 51000,
+      "price_label": "Smartstore Price",
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-30",
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13966447160"
+      },
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-30T04:30:31+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13966447160",
+          "url": "https://smartstore.naver.com/eraitrading/products/13966447160?nt_source=showroom&nt_medium=showroom&nt_detail=13966447160&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        }
+      },
+      "specs": [
+        {
+          "label": "상품 번호",
+          "value": "No.16"
+        },
+        {
+          "label": "판매 상태",
+          "value": "스마트스토어 판매중 (2026-12-30 확인)"
+        },
+        {
+          "label": "카테고리",
+          "value": "MEN"
+        },
+        {
+          "label": "색상",
+          "value": "블랙 · 그린 · 헤더그레이"
+        },
+        {
+          "label": "사이즈",
+          "value": "S(95) · M(100) · L(105) · XL(110)"
+        }
+      ],
+      "note": "모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 실시간 옵션·재고·가격은 스마트스토어에서 확인해 주세요.",
+      "keywords": [
+        "16",
+        "No.16",
+        "16번",
+        "CODEGRAPHY",
+        "코드그라피",
+        "CGP",
+        "플리스후드티",
+        "남성후드"
+      ],
+      "status": "ON_SALE"
+    },
+    {
+      "id": "no-17",
+      "short_no": "17",
+      "display_no": "No.17",
+      "code": "No.17",
+      "public_id": "13970086099",
+      "badge": "No.17",
+      "added_at": "2026-12-30T04:30:31+09:00",
+      "brand": "COLUMBIA",
+      "name": "컬럼비아 남성 후드 다운 재킷",
+      "gender": "men",
+      "images": [
+        {
+          "src": "https://shop-phinf.pstatic.net/20261223_167/1797963043057s6Phg_JPEG/129297460568656098_922199272.jpg",
+          "alt": "컬럼비아 남성 후드 다운 재킷 대표 이미지"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261223_95/1797963044890aGGcB_JPEG/20718471664255111_512819440.jpg",
+          "alt": "컬럼비아 남성 후드 다운 재킷 상세 이미지 1"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261223_17/1797963045981a0fu7_JPEG/20718472755842304_1956111394.jpg",
+          "alt": "컬럼비아 남성 후드 다운 재킷 상세 이미지 2"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261223_32/1797963047224E10d6_JPEG/22866207148334681_22891799.jpg",
+          "alt": "컬럼비아 남성 후드 다운 재킷 상세 이미지 3"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261223_68/1797963048512rTxpX_JPEG/111815914374599154_1508738498.jpg",
+          "alt": "컬럼비아 남성 후드 다운 재킷 상세 이미지 4"
+        }
+      ],
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#141414"
+        },
+        {
+          "name": "네이비",
+          "hex": "#1f2c46"
+        },
+        {
+          "name": "스톤그린",
+          "hex": "#2f5741"
+        }
+      ],
+      "sizes": [
+        "M(95)",
+        "L(100)",
+        "XL(105)",
+        "XXL(110)"
+      ],
+      "price": 129000,
+      "price_label": "Smartstore Price",
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-30",
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13970086099"
+      },
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-30T04:30:31+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13970086099",
+          "url": "https://smartstore.naver.com/eraitrading/products/13970086099?nt_source=showroom&nt_medium=showroom&nt_detail=13970086099&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        }
+      },
+      "specs": [
+        {
+          "label": "상품 번호",
+          "value": "No.17"
+        },
+        {
+          "label": "판매 상태",
+          "value": "스마트스토어 판매중 (2026-12-30 확인)"
+        },
+        {
+          "label": "카테고리",
+          "value": "MEN"
+        },
+        {
+          "label": "색상",
+          "value": "블랙 · 네이비 · 스톤그린"
+        },
+        {
+          "label": "사이즈",
+          "value": "M(95) · L(100) · XL(105) · XXL(110)"
+        }
+      ],
+      "note": "모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 실시간 옵션·재고·가격은 스마트스토어에서 확인해 주세요.",
+      "keywords": [
+        "17",
+        "No.17",
+        "17번",
+        "COLUMBIA",
+        "컬럼비아",
+        "후드다운",
+        "남성패딩",
+        "다운재킷"
+      ],
+      "status": "ON_SALE"
+    },
+    {
+      "id": "no-18",
+      "short_no": "18",
+      "display_no": "No.18",
+      "code": "No.18",
+      "public_id": "13970072752",
+      "badge": "No.18",
+      "added_at": "2026-12-30T04:30:31+09:00",
+      "brand": "COLUMBIA",
+      "name": "컬럼비아 남성 하이브리드 재킷",
+      "gender": "men",
+      "images": [
+        {
+          "src": "https://shop-phinf.pstatic.net/20261223_262/1797962907646t0dNd_JPEG/104475335298247490_1071918211.jpg",
+          "alt": "컬럼비아 남성 하이브리드 재킷 대표 이미지"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261223_28/1797962908833mKzD6_JPEG/4798068464467352_1435829090.jpg",
+          "alt": "컬럼비아 남성 하이브리드 재킷 상세 이미지 1"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261223_22/1797962909924Cb9Tt_JPEG/28736858072741051_511005844.jpg",
+          "alt": "컬럼비아 남성 하이브리드 재킷 상세 이미지 2"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261223_270/17979629111916Me5i_JPEG/132095759217929065_130554348.jpg",
+          "alt": "컬럼비아 남성 하이브리드 재킷 상세 이미지 3"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261223_51/1797962912428nhfP6_JPEG/132095760452750768_503949661.jpg",
+          "alt": "컬럼비아 남성 하이브리드 재킷 상세 이미지 4"
+        }
+      ],
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#141414"
+        },
+        {
+          "name": "차콜",
+          "hex": "#343942"
+        },
+        {
+          "name": "다크네이비",
+          "hex": "#1f2c46"
+        }
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "price": 100000,
+      "price_label": "Smartstore Price",
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-30",
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13970072752"
+      },
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-30T04:30:31+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13970072752",
+          "url": "https://smartstore.naver.com/eraitrading/products/13970072752?nt_source=showroom&nt_medium=showroom&nt_detail=13970072752&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        }
+      },
+      "specs": [
+        {
+          "label": "상품 번호",
+          "value": "No.18"
+        },
+        {
+          "label": "판매 상태",
+          "value": "스마트스토어 판매중 (2026-12-30 확인)"
+        },
+        {
+          "label": "카테고리",
+          "value": "MEN"
+        },
+        {
+          "label": "색상",
+          "value": "블랙 · 차콜 · 다크네이비"
+        },
+        {
+          "label": "사이즈",
+          "value": "M · L · XL · XXL"
+        }
+      ],
+      "note": "모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 실시간 옵션·재고·가격은 스마트스토어에서 확인해 주세요.",
+      "keywords": [
+        "18",
+        "No.18",
+        "18번",
+        "COLUMBIA",
+        "컬럼비아",
+        "하이브리드재킷",
+        "남성경량패딩",
+        "아우터"
+      ],
+      "status": "ON_SALE"
+    },
+    {
+      "id": "no-19",
+      "short_no": "19",
+      "display_no": "No.19",
+      "code": "No.19",
+      "public_id": "13960656473",
+      "badge": "No.19",
+      "added_at": "2026-12-30T04:30:31+09:00",
+      "brand": "GUESS",
+      "name": "게스 남성 후드 바머 재킷",
+      "gender": "men",
+      "images": [
+        {
+          "src": "https://shop-phinf.pstatic.net/20261218_123/1797585520955utaSi_JPEG/76981316059059724_1048334718.jpg",
+          "alt": "게스 남성 후드 바머 재킷 대표 이미지"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261218_250/1797585523029C2pum_JPEG/124078828854072154_1513687706.jpg",
+          "alt": "게스 남성 후드 바머 재킷 상세 이미지 1"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261218_287/17975855235903AsaT_JPEG/81414514469156812_1581752796.jpg",
+          "alt": "게스 남성 후드 바머 재킷 상세 이미지 2"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261218_54/1797585523953qAECA_JPEG/124078829780726738_770212616.jpg",
+          "alt": "게스 남성 후드 바머 재킷 상세 이미지 3"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261217_47/1797516508713wXOA2_JPEG/131649356744081977_1106096635.jpg",
+          "alt": "게스 남성 후드 바머 재킷 상세 이미지 4"
+        }
+      ],
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#141414"
+        },
+        {
+          "name": "다크그레이",
+          "hex": "#4a4d52"
+        },
+        {
+          "name": "카키",
+          "hex": "#5d624c"
+        }
+      ],
+      "sizes": [
+        "95",
+        "100",
+        "105",
+        "110"
+      ],
+      "price": 130000,
+      "price_label": "Smartstore Price",
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-30",
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13960656473"
+      },
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-30T04:30:31+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13960656473",
+          "url": "https://smartstore.naver.com/eraitrading/products/13960656473?nt_source=showroom&nt_medium=showroom&nt_detail=13960656473&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        }
+      },
+      "specs": [
+        {
+          "label": "상품 번호",
+          "value": "No.19"
+        },
+        {
+          "label": "판매 상태",
+          "value": "스마트스토어 판매중 (2026-12-30 확인)"
+        },
+        {
+          "label": "카테고리",
+          "value": "MEN"
+        },
+        {
+          "label": "색상",
+          "value": "블랙 · 다크그레이 · 카키"
+        },
+        {
+          "label": "사이즈",
+          "value": "95 · 100 · 105 · 110"
+        }
+      ],
+      "note": "모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 실시간 옵션·재고·가격은 스마트스토어에서 확인해 주세요.",
+      "keywords": [
+        "19",
+        "No.19",
+        "19번",
+        "GUESS",
+        "게스",
+        "후드바머",
+        "항공점퍼",
+        "블루종"
+      ],
+      "status": "ON_SALE"
+    },
+    {
+      "id": "no-20",
+      "short_no": "20",
+      "display_no": "No.20",
+      "code": "No.20",
+      "public_id": "13970080287",
+      "badge": "No.20",
+      "added_at": "2026-12-30T04:30:31+09:00",
+      "brand": "PUMA",
+      "name": "푸마 여성 프리마로프트 패딩 재킷",
+      "gender": "women",
+      "images": [
+        {
+          "src": "https://shop-phinf.pstatic.net/20261223_54/1797962981448TVlAN_JPEG/77358776554268772_340080967.jpg",
+          "alt": "푸마 여성 프리마로프트 패딩 재킷 대표 이미지"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261223_135/1797962982730wBcTc_JPEG/28736930877708139_665033038.jpg",
+          "alt": "푸마 여성 프리마로프트 패딩 재킷 상세 이미지 1"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261223_175/179796298383760QVA_JPEG/104475411494023319_162369585.jpg",
+          "alt": "푸마 여성 프리마로프트 패딩 재킷 상세 이미지 2"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261223_255/1797962985105VPb34_JPEG/129297402622011126_2063064439.jpg",
+          "alt": "푸마 여성 프리마로프트 패딩 재킷 상세 이미지 3"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261223_217/1797962986540K8xwf_JPEG/104475414156440710_433518720.jpg",
+          "alt": "푸마 여성 프리마로프트 패딩 재킷 상세 이미지 4"
+        }
+      ],
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#141414"
+        },
+        {
+          "name": "아이보리",
+          "hex": "#e8e0d5"
+        },
+        {
+          "name": "라이트그레이",
+          "hex": "#c5c7ca"
         }
       ],
       "sizes": [
@@ -45,248 +973,87 @@
         "M",
         "L"
       ],
-      "price": 126000,
-      "price_label": "쿠팡·토스 판매가",
-      "links": {
-        "coupang": "https://www.coupang.com/vp/products/9840327304?vendorItemId=96274975703",
-        "toss": "https://toss.shopping/i/2755140983"
-      },
-      "hide_pending_channels": true,
-      "video": {
-        "src": "assets/692501-rev05.mp4",
-        "poster": "assets/692501-rev05-cover.jpg",
-        "duration": 15.25,
-        "credit": "Music: \"Jingle Bells\" — Kevin MacLeod (incompetech.com) / CC BY 4.0. 15.25초 발췌·음량 정규화·페이드 인/아웃."
-      },
-      "specs": [
-        {
-          "label": "판매 옵션",
-          "value": "블랙·라이트 베이지 / S·M·L"
-        },
-        {
-          "label": "재고 확인",
-          "value": "2026년 12월 7일 확인. 구매 전 판매처의 옵션·재고·가격을 확인하세요."
-        }
-      ],
-      "note": "영상의 글로시 블랙은 현재 품절입니다. 코디 상품은 포함되지 않습니다. 판매처별 가격과 구매 가능한 옵션이 다를 수 있습니다.",
-      "keywords": [
-        "네파",
-        "여성덕다운",
-        "후드베스트",
-        "패딩조끼",
-        "10호"
-      ],
-      "price_status": "UNVERIFIED",
-      "price_checked_at": "2026-12-13",
-      "price_note": "스마트스토어 미등록 · 쇼룸 126,000원과 기록 79,900원 불일치 · 대표님 확인 전 가격 변경 금지",
-      "channel_status": {
-        "coupang": "ON_SALE",
-        "toss": "ON_SALE"
-      },
-      "public_id": "nepa-hooded-down-vest",
-      "channels": {
-        "smartstore": {
-          "state": "UNREGISTERED",
-          "live": false,
-          "checked_at": "2026-12-13T03:01:55+09:00"
-        },
-        "coupang": {
-          "state": "ON_SALE",
-          "live": true,
-          "checked_at": "2026-12-13T03:01:55+09:00",
-          "base_url": "https://www.coupang.com/vp/products/9840327304?vendorItemId=96274975703",
-          "url": "https://www.coupang.com/vp/products/9840327304?vendorItemId=96274975703&nt_source=showroom&nt_medium=showroom&nt_detail=nepa-hooded-down-vest&nt_keyword=card%3Acoupang&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Acoupang"
-        },
-        "toss": {
-          "state": "ON_SALE",
-          "live": true,
-          "checked_at": "2026-12-13T03:01:55+09:00",
-          "base_url": "https://toss.shopping/i/2755140983",
-          "url": "https://toss.shopping/i/2755140983?nt_source=showroom&nt_medium=showroom&nt_detail=nepa-hooded-down-vest&nt_keyword=card%3Atoss&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Atoss"
-        }
-      },
-      "status": "ON_SALE"
-    },
-    {
-      "id": "699920",
-      "added_at": "2026-12-05T17:32:38.252Z",
-      "brand": "LAP",
-      "name": "LAP 후디 단품 · 쿠팡 상하 세트",
-      "code": "699920",
-      "badge": "NEW",
-      "images": [
-        {
-          "src": "assets/lap-699920-691630-rev10.webp",
-          "alt": "LAP 후디 조거 착장 참고 영상"
-        }
-      ],
-      "colors": [
-        {
-          "name": "차콜 그레이",
-          "hex": "#3c3c3c"
-        },
-        {
-          "name": "그레이 멜란지",
-          "hex": "#999999"
-        },
-        {
-          "name": "오트밀 멜란지",
-          "hex": "#ddd4c3"
-        }
-      ],
-      "sizes": [
-        "S/M",
-        "M/L"
-      ],
-      "price": 51000,
-      "links": {
-        "smartstore": "https://smartstore.naver.com/eraitrading/products/13910043387",
-        "coupang": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738"
-      },
-      "specs": [
-        {
-          "label": "구매 안내",
-          "value": "스마트스토어는 단품, 쿠팡은 후디와 조거 세트입니다."
-        }
-      ],
-      "note": "스마트스토어는 후디 단품입니다. 조거는 별도 구매이며 쿠팡 링크는 후디·조거 세트입니다.",
-      "keywords": [
-        "LAP",
-        "후디",
-        "조거",
-        "기모"
-      ],
+      "price": 130000,
+      "price_label": "Smartstore Price",
       "price_status": "VERIFIED",
-      "price_checked_at": "2026-12-13",
-      "price_note": "스마트스토어 51,000원 · 2026-12-13 실측 일치",
-      "channel_status": {
-        "smartstore": "ON_SALE",
-        "coupang": "ON_SALE"
+      "price_checked_at": "2026-12-30",
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13970080287"
       },
-      "public_id": "13910043387",
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
       "channels": {
         "smartstore": {
           "state": "ON_SALE",
           "live": true,
-          "checked_at": "2026-12-13T03:01:55+09:00",
-          "base_url": "https://smartstore.naver.com/eraitrading/products/13910043387",
-          "url": "https://smartstore.naver.com/eraitrading/products/13910043387?nt_source=showroom&nt_medium=showroom&nt_detail=13910043387&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
-        },
-        "coupang": {
-          "state": "ON_SALE",
-          "live": true,
-          "checked_at": "2026-12-13T03:01:55+09:00",
-          "base_url": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738",
-          "url": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738&nt_source=showroom&nt_medium=showroom&nt_detail=13910043387&nt_keyword=card%3Acoupang&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Acoupang"
-        },
-        "toss": {
-          "state": "UNREGISTERED",
-          "live": false,
-          "checked_at": "2026-12-13T03:01:55+09:00"
+          "checked_at": "2026-12-30T04:30:31+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13970080287",
+          "url": "https://smartstore.naver.com/eraitrading/products/13970080287?nt_source=showroom&nt_medium=showroom&nt_detail=13970080287&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
         }
-      },
-      "status": "ON_SALE"
-    },
-    {
-      "id": "691630",
-      "added_at": "2026-12-05T17:32:38.252Z",
-      "brand": "LAP",
-      "name": "LAP 조거 단품 · 쿠팡 상하 세트",
-      "code": "691630",
-      "badge": "NEW",
-      "images": [
-        {
-          "src": "assets/lap-699920-691630-rev10.webp",
-          "alt": "LAP 후디 조거 착장 참고 영상"
-        }
-      ],
-      "colors": [
-        {
-          "name": "차콜 그레이",
-          "hex": "#3c3c3c"
-        },
-        {
-          "name": "그레이 멜란지",
-          "hex": "#999999"
-        },
-        {
-          "name": "오트밀 멜란지",
-          "hex": "#ddd4c3"
-        }
-      ],
-      "sizes": [
-        "S/M",
-        "M/L"
-      ],
-      "price": 48000,
-      "links": {
-        "smartstore": "https://smartstore.naver.com/eraitrading/products/13910035317",
-        "coupang": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738"
       },
       "specs": [
         {
-          "label": "구매 안내",
-          "value": "스마트스토어는 단품, 쿠팡은 후디와 조거 세트입니다."
+          "label": "상품 번호",
+          "value": "No.20"
+        },
+        {
+          "label": "판매 상태",
+          "value": "스마트스토어 판매중 (2026-12-30 확인)"
+        },
+        {
+          "label": "카테고리",
+          "value": "WOMEN"
+        },
+        {
+          "label": "색상",
+          "value": "블랙 · 아이보리 · 라이트그레이"
+        },
+        {
+          "label": "사이즈",
+          "value": "S · M · L"
         }
       ],
-      "note": "스마트스토어는 조거 단품입니다. 후디는 별도 구매이며 쿠팡 링크는 후디·조거 세트입니다.",
+      "note": "모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 실시간 옵션·재고·가격은 스마트스토어에서 확인해 주세요.",
       "keywords": [
-        "LAP",
-        "후디",
-        "조거",
-        "기모"
+        "20",
+        "No.20",
+        "20번",
+        "PUMA",
+        "푸마",
+        "프리마로프트",
+        "여성패딩",
+        "겨울아우터"
       ],
-      "price_status": "VERIFIED",
-      "price_checked_at": "2026-12-13",
-      "price_note": "스마트스토어 48,000원 · 2026-12-13 실측 일치",
-      "channel_status": {
-        "smartstore": "ON_SALE",
-        "coupang": "ON_SALE"
-      },
-      "public_id": "13910035317",
-      "channels": {
-        "smartstore": {
-          "state": "ON_SALE",
-          "live": true,
-          "checked_at": "2026-12-13T03:01:55+09:00",
-          "base_url": "https://smartstore.naver.com/eraitrading/products/13910035317",
-          "url": "https://smartstore.naver.com/eraitrading/products/13910035317?nt_source=showroom&nt_medium=showroom&nt_detail=13910035317&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
-        },
-        "coupang": {
-          "state": "ON_SALE",
-          "live": true,
-          "checked_at": "2026-12-13T03:01:55+09:00",
-          "base_url": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738",
-          "url": "https://www.coupang.com/vp/products/9803440590?itemId=29356461434&vendorItemId=96269377738&nt_source=showroom&nt_medium=showroom&nt_detail=13910035317&nt_keyword=card%3Acoupang&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Acoupang"
-        },
-        "toss": {
-          "state": "UNREGISTERED",
-          "live": false,
-          "checked_at": "2026-12-13T03:01:55+09:00"
-        }
-      },
       "status": "ON_SALE"
     },
     {
-      "id": "13904807773",
-      "added_at": "2026-12-03T04:36:56.829Z",
+      "id": "no-21",
+      "short_no": "21",
+      "display_no": "No.21",
+      "code": "No.21",
+      "public_id": "13904807773",
+      "badge": "No.21",
+      "added_at": "2026-12-30T04:30:31+09:00",
       "brand": "NEPA",
       "name": "네파 여성 벨티드 숄 후드 미드 구스다운 재킷",
-      "name_en": "Women's Belted Shawl Hood Mid Goose Down Jacket",
-      "code": "13904807773",
-      "badge": "NEW",
+      "gender": "women",
       "images": [
         {
-          "src": "https://shop-phinf.pstatic.net/20261129_167/1795882360869bXMQk_JPEG/37339956043887675_1696432377.jpg?type=o1000_webp",
+          "src": "https://shop-phinf.pstatic.net/20261129_167/1795882360869bXMQk_JPEG/37339956043887675_1696432377.jpg",
           "alt": "네파 여성 벨티드 숄 후드 미드 구스다운 재킷 대표 이미지"
         },
         {
-          "src": "https://shop-phinf.pstatic.net/20261129_215/1795882358525RngV3_JPEG/37117226337354005_1154657674.jpg?type=o1000_webp",
-          "alt": "네파 여성 구스다운 재킷 상품 이미지"
+          "src": "https://shop-phinf.pstatic.net/20261129_215/1795882358525RngV3_JPEG/37117226337354005_1154657674.jpg",
+          "alt": "네파 여성 벨티드 숄 후드 미드 구스다운 재킷 상세 이미지 1"
         },
         {
-          "src": "https://shop-phinf.pstatic.net/20261129_123/1795882359311XHUr5_JPEG/130015203429264909_662234038.jpg?type=o1000_webp",
-          "alt": "네파 여성 구스다운 재킷 추가 이미지"
+          "src": "https://shop-phinf.pstatic.net/20261129_123/1795882359311XHUr5_JPEG/130015203429264909_662234038.jpg",
+          "alt": "네파 여성 벨티드 숄 후드 미드 구스다운 재킷 상세 이미지 2"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261129_154/1795882360104we1uS_JPEG/37339955280400543_1479115157.jpg",
+          "alt": "네파 여성 벨티드 숄 후드 미드 구스다운 재킷 상세 이미지 3"
         }
       ],
       "colors": [
@@ -309,441 +1076,657 @@
         "L",
         "XL"
       ],
-      "price": 179000,
-      "links": {
-        "smartstore": "https://smartstore.naver.com/eraitrading/products/13904807773",
-        "coupang": "https://www.coupang.com/vp/products/9773740082?itemId=29257050242&vendorItemId=96275044652",
-        "toss": "https://toss.shopping/i/2755136765"
-      },
-      "specs": [
-        {
-          "label": "소재",
-          "value": "겉감·안감 나일론 100% · 주머니 안감 폴리에스터 100%"
-        },
-        {
-          "label": "충전재",
-          "value": "거위솜털 80% · 거위깃털 20%"
-        },
-        {
-          "label": "원산지",
-          "value": "베트남"
-        },
-        {
-          "label": "출고",
-          "value": "대금 지급일로부터 3일 이내 발송"
-        },
-        {
-          "label": "배송",
-          "value": "무료배송 · 택배"
-        },
-        {
-          "label": "교환·반품",
-          "value": "구매처 접수 · 왕복 배송비 7,500원"
-        }
-      ],
-      "note": "모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 가격과 옵션은 스마트스토어에서 확인해 주세요.",
-      "keywords": [
-        "네파",
-        "여성구스다운",
-        "여성패딩",
-        "벨티드다운",
-        "미드다운"
-      ],
+      "price": 177000,
+      "price_label": "Smartstore Price",
       "price_status": "VERIFIED",
-      "price_checked_at": "2026-12-13",
-      "price_note": "스마트스토어 179,000원 · 판매중",
-      "channel_status": {
-        "smartstore": "ON_SALE",
-        "coupang": "ON_SALE",
-        "toss": "ON_SALE"
+      "price_checked_at": "2026-12-30",
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13904807773"
       },
-      "public_id": "13904807773",
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
       "channels": {
         "smartstore": {
           "state": "ON_SALE",
           "live": true,
-          "checked_at": "2026-12-13T03:01:55+09:00",
+          "checked_at": "2026-12-30T04:30:31+09:00",
           "base_url": "https://smartstore.naver.com/eraitrading/products/13904807773",
           "url": "https://smartstore.naver.com/eraitrading/products/13904807773?nt_source=showroom&nt_medium=showroom&nt_detail=13904807773&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
-        },
-        "coupang": {
-          "state": "ON_SALE",
-          "live": true,
-          "checked_at": "2026-12-13T03:01:55+09:00",
-          "base_url": "https://www.coupang.com/vp/products/9773740082?itemId=29257050242&vendorItemId=96275044652",
-          "url": "https://www.coupang.com/vp/products/9773740082?itemId=29257050242&vendorItemId=96275044652&nt_source=showroom&nt_medium=showroom&nt_detail=13904807773&nt_keyword=card%3Acoupang&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Acoupang"
-        },
-        "toss": {
-          "state": "ON_SALE",
-          "live": true,
-          "checked_at": "2026-12-13T03:01:55+09:00",
-          "base_url": "https://toss.shopping/i/2755136765",
-          "url": "https://toss.shopping/i/2755136765?nt_source=showroom&nt_medium=showroom&nt_detail=13904807773&nt_keyword=card%3Atoss&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Atoss"
         }
-      },
-      "status": "ON_SALE"
-    },
-    {
-      "id": "693078-692547",
-      "added_at": "2026-12-01T13:40:00+09:00",
-      "brand": "GOALSTUDIO",
-      "name": "골스튜디오 남성 양면 마이크로플리스 후드 조거팬츠 상하 세트",
-      "name_en": "Men's Reversible Micro Fleece Hoodie & Jogger Pants Set",
-      "code": "693078-692547",
-      "badge": "NEW",
-      "images": [
-        {
-          "src": "assets/693078-692547-hero.jpg",
-          "alt": "골스튜디오 남성 양면 마이크로플리스 후드 조거 세트 블랙 착장"
-        },
-        {
-          "src": "assets/693078-692547-look-studio.jpg",
-          "alt": "골스튜디오 남성 후드 조거 세트 블랙 스튜디오 전신"
-        },
-        {
-          "src": "assets/693078-692547-detail-hoodie.jpg",
-          "alt": "골스튜디오 양면 마이크로플리스 후드 상의 블랙"
-        },
-        {
-          "src": "assets/693078-692547-detail-pants.jpg",
-          "alt": "골스튜디오 마이크로플리스 조거팬츠 블랙"
-        }
-      ],
-      "colors": [
-        {
-          "name": "블랙",
-          "hex": "#141414"
-        },
-        {
-          "name": "차콜",
-          "hex": "#343942"
-        }
-      ],
-      "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL"
-      ],
-      "price": 99000,
-      "links": {
-        "smartstore": "https://smartstore.naver.com/eraitrading/products/13912773850",
-        "coupang": "https://www.coupang.com/vp/products/9863883514?vendorItemId=96449536713",
-        "toss": "https://toss.shopping/i/2751114245"
       },
       "specs": [
         {
-          "label": "구성",
-          "value": "선택한 색상의 후드 상의 1개 + 조거팬츠 1개"
+          "label": "상품 번호",
+          "value": "No.21"
         },
         {
-          "label": "소재",
-          "value": "상의·하의 겉감 폴리에스터 100% (양면 마이크로플리스)"
+          "label": "판매 상태",
+          "value": "스마트스토어 판매중 (2026-12-30 확인)"
         },
         {
-          "label": "사이즈",
-          "value": "상의·하의 동일 S(95) / M(100) / L(105) / XL(110)"
+          "label": "카테고리",
+          "value": "WOMEN"
         },
         {
           "label": "색상",
-          "value": "블랙 · 차콜"
-        },
-        {
-          "label": "원산지",
-          "value": "베트남"
-        },
-        {
-          "label": "출고",
-          "value": "대금 지급일로부터 3일 이내 발송"
-        },
-        {
-          "label": "배송",
-          "value": "무료배송 · 택배"
-        },
-        {
-          "label": "교환·반품",
-          "value": "구매처 접수 · 왕복 배송비 7,500원"
-        }
-      ],
-      "note": "상의·하의 동일색 세트 상품입니다. 신발 등 코디 상품은 포함되지 않습니다. 영상에는 AI 연출이 포함되어 있으며 실제 색상·착용감은 상품 페이지에서 확인해 주세요.",
-      "keywords": [
-        "남성플리스세트",
-        "남성트레이닝세트",
-        "후드조거세트",
-        "양면플리스",
-        "마이크로플리스",
-        "남성후드티",
-        "남성조거팬츠",
-        "플리스상하의",
-        "남성데일리웨어",
-        "남성홈웨어세트"
-      ],
-      "video": {
-        "src": "assets/693078-692547-lookbook-16s.mp4",
-        "poster": "assets/693078-692547-lookbook-poster.jpg",
-        "credit": "Music: Deck the Halls A — Kevin MacLeod (incompetech.com). 발췌·편집·페이드·음량 조정."
-      },
-      "price_status": "VERIFIED",
-      "price_checked_at": "2026-12-13",
-      "price_note": "스마트스토어 99,000원 · 판매중",
-      "channel_status": {
-        "smartstore": "ON_SALE",
-        "coupang": "ON_SALE",
-        "toss": "ON_SALE"
-      },
-      "public_id": "13912773850",
-      "channels": {
-        "smartstore": {
-          "state": "ON_SALE",
-          "live": true,
-          "checked_at": "2026-12-13T03:01:55+09:00",
-          "base_url": "https://smartstore.naver.com/eraitrading/products/13912773850",
-          "url": "https://smartstore.naver.com/eraitrading/products/13912773850?nt_source=showroom&nt_medium=showroom&nt_detail=13912773850&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
-        },
-        "coupang": {
-          "state": "ON_SALE",
-          "live": true,
-          "checked_at": "2026-12-13T03:01:55+09:00",
-          "base_url": "https://www.coupang.com/vp/products/9863883514?vendorItemId=96449536713",
-          "url": "https://www.coupang.com/vp/products/9863883514?vendorItemId=96449536713&nt_source=showroom&nt_medium=showroom&nt_detail=13912773850&nt_keyword=card%3Acoupang&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Acoupang"
-        },
-        "toss": {
-          "state": "ON_SALE",
-          "live": true,
-          "checked_at": "2026-12-13T03:01:55+09:00",
-          "base_url": "https://toss.shopping/i/2751114245",
-          "url": "https://toss.shopping/i/2751114245?nt_source=showroom&nt_medium=showroom&nt_detail=13912773850&nt_keyword=card%3Atoss&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Atoss"
-        }
-      },
-      "status": "ON_SALE"
-    },
-    {
-      "id": "693338-692403",
-      "added_at": "2026-12-01T04:05:00+09:00",
-      "brand": "PUMA",
-      "name": "푸마 여성 하이넥 마이크로 플리스 아노락 팬츠 세트",
-      "name_en": "Women's High-Neck Micro Fleece Anorak & Pants Set",
-      "code": "693338-692403",
-      "badge": "NEW",
-      "images": [
-        {
-          "src": "assets/693338-692403-hero.jpg",
-          "alt": "푸마 여성 마이크로 플리스 아노락 팬츠 세트 브라운 착장"
-        },
-        {
-          "src": "assets/693338-692403-look-black.jpg",
-          "alt": "푸마 여성 마이크로 플리스 아노락 팬츠 세트 블랙 착장"
-        },
-        {
-          "src": "assets/693338-692403-look-ivory.jpg",
-          "alt": "푸마 여성 마이크로 플리스 아노락 팬츠 세트 아이보리 착장"
-        }
-      ],
-      "colors": [
-        {
-          "name": "브라운",
-          "hex": "#533830"
-        },
-        {
-          "name": "블랙",
-          "hex": "#141414"
-        },
-        {
-          "name": "아이보리",
-          "hex": "#e5dcd1"
-        }
-      ],
-      "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL"
-      ],
-      "price": 99000,
-      "links": {
-        "smartstore": "https://smartstore.naver.com/eraitrading/products/13911560902"
-      },
-      "specs": [
-        {
-          "label": "구성",
-          "value": "하이넥 하프집업 아노락 + 밴딩 팬츠 (상하의 세트)"
-        },
-        {
-          "label": "소재",
-          "value": "상의·하의 겉감 폴리에스터 100%"
+          "value": "블랙 · 브라운 · 그레이쉬 베이지"
         },
         {
           "label": "사이즈",
-          "value": "상의·하의 동일 S / M / L / XL"
-        },
-        {
-          "label": "원산지",
-          "value": "베트남"
-        },
-        {
-          "label": "출고",
-          "value": "대금 지급일로부터 3일 이내 발송"
-        },
-        {
-          "label": "배송",
-          "value": "무료배송 · 택배"
-        },
-        {
-          "label": "교환·반품",
-          "value": "구매처 접수 · 왕복 배송비 7,500원"
+          "value": "S · M · L · XL"
         }
       ],
-      "note": "상의·하의 세트 상품입니다. 코디 상품은 포함되지 않습니다. 모니터 환경에 따라 색상이 다르게 보일 수 있습니다.",
+      "note": "모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 실시간 옵션·재고·가격은 스마트스토어에서 확인해 주세요.",
       "keywords": [
-        "여성플리스세트",
-        "마이크로플리스",
-        "플리스셋업",
-        "여성상하의세트",
-        "하프집업",
-        "여성아노락",
-        "플리스팬츠",
-        "밴딩팬츠",
-        "애슬레저룩",
-        "여성트레이닝세트"
+        "21",
+        "No.21",
+        "21번",
+        "NEPA",
+        "네파",
+        "여성구스다운",
+        "벨티드다운",
+        "미드다운"
       ],
-      "video": {
-        "src": "assets/693338-692403-lookbook-16s.mp4?v=rev8",
-        "poster": "assets/693338-692403-lookbook-poster.jpg?v=rev8-2"
-      },
-      "price_status": "VERIFIED",
-      "price_checked_at": "2026-12-13",
-      "price_note": "스마트스토어 99,000원 · 판매중 · 3컬러",
-      "channel_status": {
-        "smartstore": "ON_SALE"
-      },
-      "public_id": "13911560902",
-      "channels": {
-        "smartstore": {
-          "state": "ON_SALE",
-          "live": true,
-          "checked_at": "2026-12-13T03:01:55+09:00",
-          "base_url": "https://smartstore.naver.com/eraitrading/products/13911560902",
-          "url": "https://smartstore.naver.com/eraitrading/products/13911560902?nt_source=showroom&nt_medium=showroom&nt_detail=13911560902&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
-        },
-        "coupang": {
-          "state": "UNREGISTERED",
-          "live": false,
-          "checked_at": "2026-12-13T03:01:55+09:00"
-        },
-        "toss": {
-          "state": "UNREGISTERED",
-          "live": false,
-          "checked_at": "2026-12-13T03:01:55+09:00"
-        }
-      },
       "status": "ON_SALE"
     },
     {
-      "id": "692401",
-      "added_at": "2026-12-01T00:30:00+09:00",
-      "brand": "PUMA",
-      "name": "푸마 여성 숏 덕다운 재킷",
-      "name_en": "Women's Short Duck Down Jacket",
-      "code": "692401",
-      "badge": "NEW",
+      "id": "no-22",
+      "short_no": "22",
+      "display_no": "No.22",
+      "code": "No.22",
+      "public_id": "13975987171",
+      "badge": "No.22",
+      "added_at": "2026-12-30T04:30:31+09:00",
+      "brand": "MILLET",
+      "name": "밀레 남성 웰딩 다운 재킷",
+      "gender": "men",
       "images": [
         {
-          "src": "assets/692401-hero.jpg",
-          "alt": "푸마 여성 숏 덕다운 재킷 골드 착장"
+          "src": "https://shop-phinf.pstatic.net/20261225_214/1798191344048roliH_JPEG/23483577102534780_782303505.jpg",
+          "alt": "밀레 남성 웰딩 다운 재킷 대표 이미지"
         },
         {
-          "src": "assets/692401-look-black.jpg",
-          "alt": "푸마 여성 숏 덕다운 재킷 블랙 착장"
+          "src": "https://shop-phinf.pstatic.net/20261225_74/1798191345156ebc6R_JPEG/23159161837752124_782297993.jpg",
+          "alt": "밀레 남성 웰딩 다운 재킷 상세 이미지 1"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261225_294/1798191346258OVOMj_JPEG/8669135190643038_1346266127.jpg",
+          "alt": "밀레 남성 웰딩 다운 재킷 상세 이미지 2"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261225_106/1798191347417qAWwn_JPEG/8669136327462170_847884037.jpg",
+          "alt": "밀레 남성 웰딩 다운 재킷 상세 이미지 3"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261225_16/1798191348695OpzYR_JPEG/61172451446621554_94296977.jpg",
+          "alt": "밀레 남성 웰딩 다운 재킷 상세 이미지 4"
         }
       ],
       "colors": [
         {
-          "name": "골드",
-          "hex": "#a89a86"
+          "name": "베이지",
+          "hex": "#cbbca5"
         },
         {
           "name": "블랙",
           "hex": "#141414"
         },
         {
-          "name": "화이트",
-          "hex": "#efefec"
+          "name": "카키",
+          "hex": "#5d624c"
         }
       ],
       "sizes": [
-        "S",
-        "M",
-        "L"
+        "95(M)",
+        "100(L)",
+        "105(XL)",
+        "110(XXL)"
       ],
-      "price": 147000,
-      "links": {
-        "smartstore": "https://smartstore.naver.com/eraitrading/products/13906086100"
-      },
-      "specs": [
-        {
-          "label": "소재",
-          "value": "겉감·안감 나일론 100%"
-        },
-        {
-          "label": "충전재",
-          "value": "오리솜털 80% · 오리깃털 20%"
-        },
-        {
-          "label": "원산지",
-          "value": "베트남"
-        },
-        {
-          "label": "출고",
-          "value": "주문 확인 후 1~3일 내 발송"
-        },
-        {
-          "label": "배송",
-          "value": "무료배송 · 롯데택배"
-        },
-        {
-          "label": "교환·반품",
-          "value": "구매처 접수 · 왕복 배송비 7,500원"
-        }
-      ],
-      "note": "코디 상품은 포함되지 않습니다. 모니터 환경에 따라 색상이 다르게 보일 수 있습니다.",
-      "keywords": [
-        "푸마다운",
-        "여성덕다운",
-        "여성숏패딩",
-        "숏다운",
-        "오리털패딩",
-        "글로시패딩",
-        "다운재킷",
-        "여성아우터",
-        "겨울점퍼",
-        "애슬레저"
-      ],
+      "price": 107900,
+      "price_label": "Smartstore Price",
       "price_status": "VERIFIED",
-      "price_checked_at": "2026-12-13",
-      "price_note": "스마트스토어 147,000원 · 판매중",
+      "price_checked_at": "2026-12-30",
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13975987171"
+      },
       "channel_status": {
         "smartstore": "ON_SALE"
       },
-      "public_id": "13906086100",
       "channels": {
         "smartstore": {
           "state": "ON_SALE",
           "live": true,
-          "checked_at": "2026-12-13T03:01:55+09:00",
-          "base_url": "https://smartstore.naver.com/eraitrading/products/13906086100",
-          "url": "https://smartstore.naver.com/eraitrading/products/13906086100?nt_source=showroom&nt_medium=showroom&nt_detail=13906086100&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
-        },
-        "coupang": {
-          "state": "UNREGISTERED",
-          "live": false,
-          "checked_at": "2026-12-13T03:01:55+09:00"
-        },
-        "toss": {
-          "state": "UNREGISTERED",
-          "live": false,
-          "checked_at": "2026-12-13T03:01:55+09:00"
+          "checked_at": "2026-12-30T04:30:31+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13975987171",
+          "url": "https://smartstore.naver.com/eraitrading/products/13975987171?nt_source=showroom&nt_medium=showroom&nt_detail=13975987171&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
         }
       },
+      "specs": [
+        {
+          "label": "상품 번호",
+          "value": "No.22"
+        },
+        {
+          "label": "판매 상태",
+          "value": "스마트스토어 판매중 (2026-12-30 확인)"
+        },
+        {
+          "label": "카테고리",
+          "value": "MEN"
+        },
+        {
+          "label": "색상",
+          "value": "베이지 · 블랙 · 카키"
+        },
+        {
+          "label": "사이즈",
+          "value": "95(M) · 100(L) · 105(XL) · 110(XXL)"
+        }
+      ],
+      "note": "모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 실시간 옵션·재고·가격은 스마트스토어에서 확인해 주세요.",
+      "keywords": [
+        "22",
+        "No.22",
+        "22번",
+        "MILLET",
+        "밀레",
+        "웰딩다운",
+        "남성다운재킷",
+        "겨울패딩"
+      ],
+      "status": "ON_SALE"
+    },
+    {
+      "id": "no-23",
+      "short_no": "23",
+      "display_no": "No.23",
+      "code": "No.23",
+      "public_id": "13906072638",
+      "badge": "No.23",
+      "added_at": "2026-12-30T04:30:31+09:00",
+      "brand": "COLUMBIA",
+      "name": "컬럼비아 남성 플리스 바지",
+      "gender": "men",
+      "images": [
+        {
+          "src": "https://shop-phinf.pstatic.net/20261129_205/1795920862568ESEo2_JPEG/5834304682208679_1352677191.jpg",
+          "alt": "컬럼비아 남성 플리스 바지 대표 이미지"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261129_83/1795920865138yQyXu_JPEG/5834307264592844_1778049577.jpg",
+          "alt": "컬럼비아 남성 플리스 바지 상세 이미지 1"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261129_47/1795920865785fVSl1_JPEG/58386080910233503_1601206223.jpg",
+          "alt": "컬럼비아 남성 플리스 바지 상세 이미지 2"
+        }
+      ],
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#141414"
+        },
+        {
+          "name": "다크네이비",
+          "hex": "#1f2c46"
+        }
+      ],
+      "sizes": [
+        "M(30)",
+        "L(32)"
+      ],
+      "price": 71000,
+      "price_label": "Smartstore Price",
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-30",
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13906072638"
+      },
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-30T04:30:31+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13906072638",
+          "url": "https://smartstore.naver.com/eraitrading/products/13906072638?nt_source=showroom&nt_medium=showroom&nt_detail=13906072638&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        }
+      },
+      "specs": [
+        {
+          "label": "상품 번호",
+          "value": "No.23"
+        },
+        {
+          "label": "판매 상태",
+          "value": "스마트스토어 판매중 (2026-12-30 확인)"
+        },
+        {
+          "label": "카테고리",
+          "value": "MEN"
+        },
+        {
+          "label": "색상",
+          "value": "블랙 · 다크네이비"
+        },
+        {
+          "label": "사이즈",
+          "value": "M(30) · L(32)"
+        }
+      ],
+      "note": "모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 실시간 옵션·재고·가격은 스마트스토어에서 확인해 주세요.",
+      "keywords": [
+        "23",
+        "No.23",
+        "23번",
+        "COLUMBIA",
+        "컬럼비아",
+        "플리스바지",
+        "남성겨울바지",
+        "방한팬츠"
+      ],
+      "status": "ON_SALE"
+    },
+    {
+      "id": "no-24",
+      "short_no": "24",
+      "display_no": "No.24",
+      "code": "No.24",
+      "public_id": "13916232035",
+      "badge": "No.24",
+      "added_at": "2026-12-30T04:30:31+09:00",
+      "brand": "SUPERIOR",
+      "name": "슈페리어 남성 패딩 골프 바지",
+      "gender": "men",
+      "images": [
+        {
+          "src": "https://shop-phinf.pstatic.net/20261202_12/1796188209035Xub8Y_JPEG/130321000161006434_1196151247.jpg",
+          "alt": "슈페리어 남성 패딩 골프 바지 대표 이미지"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261202_250/17961882098050yJ6k_JPEG/130321044931743977_1613001079.jpg",
+          "alt": "슈페리어 남성 패딩 골프 바지 상세 이미지 1"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261202_275/1796188210326iPfja_JPEG/42932919473886712_244523291.jpg",
+          "alt": "슈페리어 남성 패딩 골프 바지 상세 이미지 2"
+        }
+      ],
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#141414"
+        },
+        {
+          "name": "다크그레이",
+          "hex": "#4a4d52"
+        },
+        {
+          "name": "네이비",
+          "hex": "#1f2c46"
+        }
+      ],
+      "sizes": [
+        "30"
+      ],
+      "price": 83000,
+      "price_label": "Smartstore Price",
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-30",
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13916232035"
+      },
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-30T04:30:31+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13916232035",
+          "url": "https://smartstore.naver.com/eraitrading/products/13916232035?nt_source=showroom&nt_medium=showroom&nt_detail=13916232035&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        }
+      },
+      "specs": [
+        {
+          "label": "상품 번호",
+          "value": "No.24"
+        },
+        {
+          "label": "판매 상태",
+          "value": "스마트스토어 판매중 (2026-12-30 확인)"
+        },
+        {
+          "label": "카테고리",
+          "value": "MEN"
+        },
+        {
+          "label": "색상",
+          "value": "블랙 · 다크그레이 · 네이비"
+        },
+        {
+          "label": "사이즈",
+          "value": "30"
+        }
+      ],
+      "note": "모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 실시간 옵션·재고·가격은 스마트스토어에서 확인해 주세요.",
+      "keywords": [
+        "24",
+        "No.24",
+        "24번",
+        "SUPERIOR",
+        "슈페리어",
+        "패딩골프바지",
+        "남성골프팬츠",
+        "겨울골프"
+      ],
+      "status": "ON_SALE"
+    },
+    {
+      "id": "no-25",
+      "short_no": "25",
+      "display_no": "No.25",
+      "code": "No.25",
+      "public_id": "13969559395",
+      "badge": "No.25",
+      "added_at": "2026-12-30T04:30:31+09:00",
+      "brand": "EIDER",
+      "name": "아이더 남성 하이브리드 패딩 재킷",
+      "gender": "men",
+      "images": [
+        {
+          "src": "https://shop-phinf.pstatic.net/20261222_137/1797946187584pqCfv_JPEG/22849347510096605_375726898.jpg",
+          "alt": "아이더 남성 하이브리드 패딩 재킷 대표 이미지"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261222_179/1797946188809fnUfx_JPEG/132079036841120143_52730358.jpg",
+          "alt": "아이더 남성 하이브리드 패딩 재킷 상세 이미지 1"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261222_152/1797946190217HOYvX_JPEG/81775181095950244_1539394821.jpg",
+          "alt": "아이더 남성 하이브리드 패딩 재킷 상세 이미지 2"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261222_190/1797946191546o402s_JPEG/124439497370290584_1204069236.jpg",
+          "alt": "아이더 남성 하이브리드 패딩 재킷 상세 이미지 3"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261222_226/1797946193177GOz3s_JPEG/132079041202258291_7250862.jpg",
+          "alt": "아이더 남성 하이브리드 패딩 재킷 상세 이미지 4"
+        }
+      ],
+      "colors": [
+        {
+          "name": "그레이",
+          "hex": "#8b8d91"
+        },
+        {
+          "name": "블랙",
+          "hex": "#141414"
+        },
+        {
+          "name": "네이비",
+          "hex": "#1f2c46"
+        }
+      ],
+      "sizes": [
+        "M(95)",
+        "L(100)",
+        "XL(105)",
+        "XXL(110)"
+      ],
+      "price": 130000,
+      "price_label": "Smartstore Price",
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-30",
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13969559395"
+      },
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-30T04:30:31+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13969559395",
+          "url": "https://smartstore.naver.com/eraitrading/products/13969559395?nt_source=showroom&nt_medium=showroom&nt_detail=13969559395&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        }
+      },
+      "specs": [
+        {
+          "label": "상품 번호",
+          "value": "No.25"
+        },
+        {
+          "label": "판매 상태",
+          "value": "스마트스토어 판매중 (2026-12-30 확인)"
+        },
+        {
+          "label": "카테고리",
+          "value": "MEN"
+        },
+        {
+          "label": "색상",
+          "value": "그레이 · 블랙 · 네이비"
+        },
+        {
+          "label": "사이즈",
+          "value": "M(95) · L(100) · XL(105) · XXL(110)"
+        }
+      ],
+      "note": "모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 실시간 옵션·재고·가격은 스마트스토어에서 확인해 주세요.",
+      "keywords": [
+        "25",
+        "No.25",
+        "25번",
+        "EIDER",
+        "아이더",
+        "하이브리드패딩",
+        "남성패딩",
+        "아우터"
+      ],
+      "status": "ON_SALE"
+    },
+    {
+      "id": "no-26",
+      "short_no": "26",
+      "display_no": "No.26",
+      "code": "No.26",
+      "public_id": "13910043387",
+      "badge": "No.26",
+      "added_at": "2026-12-30T04:30:31+09:00",
+      "brand": "LAP",
+      "name": "LAP 여성 기모 부클 레터링 루즈핏 후드티",
+      "gender": "women",
+      "images": [
+        {
+          "src": "https://shop-phinf.pstatic.net/20261130_279/17960252231473cEtR_JPEG/37482818322122982_1198029872.jpg",
+          "alt": "LAP 여성 기모 부클 레터링 루즈핏 후드티 대표 이미지"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261130_166/1796025224632vA7Ee_JPEG/37260092438666829_1183297629.jpg",
+          "alt": "LAP 여성 기모 부클 레터링 루즈핏 후드티 상세 이미지 1"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261130_55/1796025225175tpteD_JPEG/58490440299314007_1455373296.jpg",
+          "alt": "LAP 여성 기모 부클 레터링 루즈핏 후드티 상세 이미지 2"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261130_287/1796025225634umWWm_JPEG/130158016757677800_2032702596.jpg",
+          "alt": "LAP 여성 기모 부클 레터링 루즈핏 후드티 상세 이미지 3"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261130_253/1796025226250h33OR_JPEG/130158017374419091_354781145.jpg",
+          "alt": "LAP 여성 기모 부클 레터링 루즈핏 후드티 상세 이미지 4"
+        }
+      ],
+      "colors": [
+        {
+          "name": "그레이 멜란지",
+          "hex": "#8b8d91"
+        },
+        {
+          "name": "오트밀 멜란지",
+          "hex": "#ddd4c3"
+        }
+      ],
+      "sizes": [
+        "S/M",
+        "M/L"
+      ],
+      "price": 45000,
+      "price_label": "Smartstore Price",
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-30",
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13910043387"
+      },
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-30T04:30:31+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13910043387",
+          "url": "https://smartstore.naver.com/eraitrading/products/13910043387?nt_source=showroom&nt_medium=showroom&nt_detail=13910043387&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        }
+      },
+      "specs": [
+        {
+          "label": "상품 번호",
+          "value": "No.26"
+        },
+        {
+          "label": "판매 상태",
+          "value": "스마트스토어 판매중 (2026-12-30 확인)"
+        },
+        {
+          "label": "카테고리",
+          "value": "WOMEN"
+        },
+        {
+          "label": "색상",
+          "value": "그레이 멜란지 · 오트밀 멜란지"
+        },
+        {
+          "label": "사이즈",
+          "value": "S/M · M/L"
+        }
+      ],
+      "note": "스마트스토어 단품 상품입니다. 모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 실시간 옵션·재고·가격은 스마트스토어에서 확인해 주세요.",
+      "keywords": [
+        "26",
+        "No.26",
+        "26번",
+        "LAP",
+        "랩후드티",
+        "기모후드티",
+        "여성후드"
+      ],
+      "status": "ON_SALE"
+    },
+    {
+      "id": "no-27",
+      "short_no": "27",
+      "display_no": "No.27",
+      "code": "No.27",
+      "public_id": "13910035317",
+      "badge": "No.27",
+      "added_at": "2026-12-30T04:30:31+09:00",
+      "brand": "LAP",
+      "name": "LAP 여성 기모 조거 팬츠",
+      "gender": "women",
+      "images": [
+        {
+          "src": "https://shop-phinf.pstatic.net/20261130_108/1796024881195GDNtD_JPEG/130157716330726198_901945356.jpg",
+          "alt": "LAP 여성 기모 조거 팬츠 대표 이미지"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261130_25/1796024883155rJ2iK_JPEG/121224975847054702_1817084934.jpg",
+          "alt": "LAP 여성 기모 조거 팬츠 상세 이미지 1"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261130_205/179602488383836XzM_JPEG/3302787645256085_1918382722.jpg",
+          "alt": "LAP 여성 기모 조거 팬츠 상세 이미지 2"
+        },
+        {
+          "src": "https://shop-phinf.pstatic.net/20261130_130/1796024884587CEPw9_JPEG/5938326701381429_935042062.jpg",
+          "alt": "LAP 여성 기모 조거 팬츠 상세 이미지 3"
+        }
+      ],
+      "colors": [
+        {
+          "name": "그레이 멜란지",
+          "hex": "#8b8d91"
+        },
+        {
+          "name": "오트밀 멜란지",
+          "hex": "#ddd4c3"
+        }
+      ],
+      "sizes": [
+        "S/M",
+        "M/L"
+      ],
+      "price": 43000,
+      "price_label": "Smartstore Price",
+      "price_status": "VERIFIED",
+      "price_checked_at": "2026-12-30",
+      "links": {
+        "smartstore": "https://smartstore.naver.com/eraitrading/products/13910035317"
+      },
+      "channel_status": {
+        "smartstore": "ON_SALE"
+      },
+      "channels": {
+        "smartstore": {
+          "state": "ON_SALE",
+          "live": true,
+          "checked_at": "2026-12-30T04:30:31+09:00",
+          "base_url": "https://smartstore.naver.com/eraitrading/products/13910035317",
+          "url": "https://smartstore.naver.com/eraitrading/products/13910035317?nt_source=showroom&nt_medium=showroom&nt_detail=13910035317&nt_keyword=card%3Asmartstore&utm_source=showroom&utm_medium=showroom&utm_campaign=the_selects&utm_content=card%3Asmartstore"
+        }
+      },
+      "specs": [
+        {
+          "label": "상품 번호",
+          "value": "No.27"
+        },
+        {
+          "label": "판매 상태",
+          "value": "스마트스토어 판매중 (2026-12-30 확인)"
+        },
+        {
+          "label": "카테고리",
+          "value": "WOMEN"
+        },
+        {
+          "label": "색상",
+          "value": "그레이 멜란지 · 오트밀 멜란지"
+        },
+        {
+          "label": "사이즈",
+          "value": "S/M · M/L"
+        }
+      ],
+      "note": "스마트스토어 단품 상품입니다. 모니터 환경에 따라 색상이 다르게 보일 수 있습니다. 실시간 옵션·재고·가격은 스마트스토어에서 확인해 주세요.",
+      "keywords": [
+        "27",
+        "No.27",
+        "27번",
+        "LAP",
+        "랩조거",
+        "기모조거팬츠",
+        "여성조거"
+      ],
       "status": "ON_SALE"
     }
   ]

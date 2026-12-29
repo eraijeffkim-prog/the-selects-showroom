@@ -2135,7 +2135,7 @@
   <section class="masthead">
     <p class="eyebrow" id="tagline">Global Multi-Shop Selection</p>
     <h1>The Selects</h1>
-    <p>글로벌 브랜드에서 엄선한 아이템만. 상품코드로 바로 찾아보세요.</p>
+    <p>글로벌 브랜드에서 엄선한 아이템만. 영상 속 상품 번호로 바로 찾아보세요.</p>
   </section>
 
   <hr class="rule">
@@ -2143,7 +2143,7 @@
   <div class="tools">
     <label class="search" for="q">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
-      <input id="q" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="상품명 또는 상품코드 검색" placeholder="상품명 또는 상품코드 검색 (예: 692401)">
+      <input id="q" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="상품 번호 또는 상품명 검색" placeholder="영상 속 번호 또는 상품명 입력 (예: 11, 스케쳐스)">
       <button class="search__clear" id="clear" type="button" aria-label="검색어 지우기">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
       </button>
@@ -2249,17 +2249,29 @@
     return null;
   }
 
+  function extractShortNo(raw) {
+    var s = norm(raw);
+    var m = s.match(/^(?:no\.?|#)?(\d{1,3})번?$/);
+    return m ? m[1] : "";
+  }
+
   function matches(p, q) {
     if (!q) return true;
-    var pool = [p.code, p.id, p.name, p.name_en, p.brand]
+    var pool = [p.short_no, p.display_no, p.code, p.name, p.name_en, p.brand]
       .concat(p.keywords || [], p.sizes || [], (p.colors || []).map(function (c) { return c.name || c; }));
     return norm(pool.join(" ")).indexOf(q) !== -1;
   }
 
   function sortNewest(arr) {
     return arr
-      .map(function (p, i) { return { p: p, i: i, t: Date.parse(p.added_at || "") || 0 }; })
-      .sort(function (a, b) { return b.t - a.t || a.i - b.i; })
+      .map(function (p, i) {
+        var num = p.short_no != null && p.short_no !== "" ? Number(p.short_no) : NaN;
+        return { p: p, i: i, num: isNaN(num) ? 999999 : num, t: Date.parse(p.added_at || "") || 0 };
+      })
+      .sort(function (a, b) {
+        if (a.num !== b.num) return a.num - b.num;
+        return b.t - a.t || a.i - b.i;
+      })
       .map(function (x) { return x.p; });
   }
 
@@ -2414,7 +2426,7 @@
         '<div class="card__head">' +
           '<div class="card__line1">' +
             (p.brand ? "<span>" + esc(p.brand) + '</span><span class="sep">/</span>' : "") +
-            '<button class="code-btn" type="button" data-code="' + esc(p.code || p.id) + '" aria-label="이 상품코드로 검색">' + esc(p.code || p.id) + "</button>" +
+            '<button class="code-btn" type="button" data-code="' + esc(p.short_no || p.code || p.id) + '" data-label="' + esc(p.display_no || p.code || p.id) + '" aria-label="이 상품 번호로 검색">' + esc(p.display_no || p.code || p.id) + "</button>" +
           "</div>" +
           "<h2>" + esc(p.name) + (p.name_en ? "<span>" + esc(p.name_en) + "</span>" : "") + "</h2>" +
           attrsHTML(p) +
@@ -2433,7 +2445,13 @@
 
   function render() {
     var q = norm(state.q);
-    var hits = state.products.filter(function (p) { return matches(p, q); });
+    var numQ = extractShortNo(state.q);
+    var hits = numQ
+      ? state.products.filter(function (p) { return String(p.short_no || "") === numQ; })
+      : [];
+    if (!hits.length) {
+      hits = state.products.filter(function (p) { return matches(p, q); });
+    }
 
     countEl.textContent = String(hits.length).padStart(2, "0");
     document.getElementById("countLabel").textContent = hits.length === 1 ? "Product" : "Products";
@@ -2486,9 +2504,11 @@
       var codeBtn = card.querySelector("[data-code]");
       if (codeBtn) {
         codeBtn.addEventListener("click", function () {
-          setQuery(codeBtn.getAttribute("data-code") || "");
+          var codeVal = codeBtn.getAttribute("data-code") || "";
+          var labelVal = codeBtn.getAttribute("data-label") || codeVal;
+          setQuery(codeVal);
           window.scrollTo({ top: 0, behavior: "smooth" });
-          toast("상품코드 " + codeBtn.getAttribute("data-code") + " 로 검색했습니다");
+          toast("상품 번호 " + labelVal + " 로 검색했습니다");
         });
       }
     });
