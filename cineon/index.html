@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CINEON 드라마 옷장 — THE SELECTS</title>
+<meta name="description" content="시네온 CINEON 드라마 속 캐릭터 착장 아우터를 실물 상품과 바로 연결해 보는 제작 후원 옷장 쇼룸입니다.">
+<meta name="theme-color" content="#0a0a0b" id="themeColor">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CINEON 드라마 옷장 — THE SELECTS">
+<meta property="og:description" content="극중 캐릭터가 실제로 입은 겨울 아우터, 현실에서도 바로 만나보세요.">
+<meta property="og:image" content="https://eraijeffkim-prog.github.io/the-selects-showroom/cineon/img/ep01_seah_drama.jpg">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+:root {
+  --bg: #0a0a0b;
+  --bg-soft: #111114;
+  --card: #15171d;
+  --fg: #f5f4f1;
+  --muted: #9899a0;
+  --line: rgba(255, 255, 255, 0.13);
+  --line-soft: rgba(255, 255, 255, 0.08);
+  --accent: #ffd438;
+  --accent-cool: #6ee0ff;
+  --btn: #f5f4f1;
+  --btn-fg: #0a0a0b;
+  --frame: 520px;
+}
+[data-theme="light"] {
+  --bg: #fafaf8;
+  --bg-soft: #f1f1ed;
+  --card: #ffffff;
+  --fg: #111215;
+  --muted: #65676e;
+  --line: rgba(0, 0, 0, 0.12);
+  --line-soft: rgba(0, 0, 0, 0.08);
+  --accent: #b88900;
+  --accent-cool: #0077a8;
+  --btn: #111215;
+  --btn-fg: #fafaf8;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg-soft);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  letter-spacing: -0.015em;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+
+.app {
+  max-width: var(--frame);
+  margin: 0 auto;
+  min-height: 100vh;
+  background: var(--bg);
+  border-left: 1px solid var(--line-soft);
+  border-right: 1px solid var(--line-soft);
+  display: flex;
+  flex-direction: column;
+}
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  height: 54px;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
+  backdrop-filter: saturate(160%) blur(12px);
+  -webkit-backdrop-filter: saturate(160%) blur(12px);
+  border-bottom: 1px solid var(--line-soft);
+}
+.back-link {
+  font-size: 12.5px;
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: color 0.18s;
+}
+.back-link:hover { color: var(--fg); }
+.wordmark {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+.theme-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  border: 1px solid transparent;
+}
+.theme-btn:hover { color: var(--fg); border-color: var(--line); }
+.theme-btn svg { width: 16px; height: 16px; }
+[data-theme="dark"] .icon-sun,
+[data-theme="light"] .icon-moon { display: none; }
+
+.hero {
+  padding: 26px 20px 18px;
+  border-bottom: 1px solid var(--line-soft);
+}
+.hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 10px;
+}
+.hero__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--accent);
+}
+.hero h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.24;
+}
+.hero__series {
+  margin: 8px 0 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent-cool);
+}
+.hero__sub {
+  margin: 8px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.ep-tabs {
+  display: flex;
+  gap: 8px;
+  padding: 14px 20px 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.ep-tabs::-webkit-scrollbar { display: none; }
+.ep-tab {
+  flex: none;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  transition: all 0.18s;
+}
+.ep-tab.active {
+  background: var(--fg);
+  color: var(--bg);
+  border-color: var(--fg);
+}
+
+.meta-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px 4px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.meta-bar b { color: var(--fg); font-weight: 700; }
+
+.list {
+  padding: 12px 16px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cineon-card {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+.cineon-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+.card-link-wrap {
+  display: block;
+}
+
+.showcase {
+  display: grid;
+  grid-template-columns: 63% 37%;
+  gap: 2px;
+  background: var(--line-soft);
+}
+.photo-box {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+.photo-box--drama {
+  background: #12151c;
+}
+.photo-box--drama img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+}
+.photo-box--real {
+  background: #ffffff;
+  aspect-ratio: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 6px 6px;
+}
+.photo-box--real img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+}
+.pill {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 4px 9px;
+  border-radius: 6px;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.pill--drama {
+  background: rgba(10, 12, 18, 0.84);
+  color: #6ee0ff;
+  border: 1px solid rgba(110, 224, 255, 0.35);
+}
+.pill--real {
+  top: 8px;
+  left: 8px;
+  background: #111318;
+  color: #ffd438;
+  font-size: 10px;
+  padding: 3px 7px;
+}
+
+.card-body {
+  padding: 16px 16px 18px;
+}
+.card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.code-pills {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.code-pill {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(255, 212, 56, 0.14);
+  color: var(--accent);
+  border: 1px solid rgba(255, 212, 56, 0.35);
+}
+.sr-pill {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(110, 224, 255, 0.12);
+  color: var(--accent-cool);
+  border: 1px solid rgba(110, 224, 255, 0.32);
+}
+.brand-txt {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+.char-line {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--fg);
+}
+.char-role {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.quote {
+  margin: 3px 0 11px;
+  font-size: 12.5px;
+  color: var(--accent-cool);
+}
+.prod-name {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.38;
+  color: var(--fg);
+}
+.attrs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+.tag {
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 5px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+}
+.price-note {
+  margin: 0 0 11px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.cta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  height: 46px;
+  border-radius: 10px;
+  background: var(--btn);
+  color: var(--btn-fg);
+  font-size: 13.5px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.cta-btn svg { width: 15px; height: 15px; }
+
+.empty {
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--muted);
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+}
+
+.foot {
+  margin-top: auto;
+  padding: 20px 20px 30px;
+  border-top: 1px solid var(--line-soft);
+  font-size: 11.5px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.foot__title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--fg);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.foot__disc {
+  margin-top: 8px;
+  font-size: 11px;
+  opacity: 0.85;
+}
+@media (min-width: 720px) {
+  body { padding: 24px 0; }
+  .app {
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.35);
+    min-height: calc(100vh - 48px);
+  }
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <a class="back-link" href="../">← 전체 쇼룸</a>
+    <div class="wordmark">CINEON × THE SELECTS</div>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="라이트 / 다크 모드 전환">
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+    </button>
+  </header>
+
+  <section class="hero">
+    <p class="hero__eyebrow"><span class="hero__dot"></span>CINEON 드라마 옷장</p>
+    <h1 id="epHeading">드라마 속 캐릭터 착장 아우터</h1>
+    <p class="hero__series" id="epSeries"></p>
+    <p class="hero__sub" id="epSubtitle">마음에 든 캐릭터 아우터, 현실에서도 바로 입어보세요 — 한 벌이 다음 화 제작비가 됩니다.</p>
+  </section>
+
+  <nav class="ep-tabs" id="epTabs" aria-label="에피소드 선택"></nav>
+
+  <div class="meta-bar">
+    <span><b id="itemCount">0</b> ITEMS</span>
+    <span id="epUpdated"></span>
+  </div>
+
+  <main class="list" id="list" aria-live="polite">
+    <div class="empty">착장 목록을 불러오는 중입니다...</div>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__title">THE SELECTS × CINEON</div>
+    <div>본 페이지는 CINEON 드라마 착장 안내용 쇼룸입니다. 구매·배송·교환은 스마트스토어에서 진행됩니다.</div>
+    <div class="foot__disc">※ 드라마 스틸 컷은 AI 3D 연출 창작물이며, 실제 상품 외관은 우측 실물 착용 컷과 스마트스토어 상세페이지를 확인해 주세요.</div>
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var themeBtn = document.getElementById("themeBtn");
+  var themeColor = document.getElementById("themeColor");
+  function applyTheme(t) {
+    document.documentElement.setAttribute("data-theme", t);
+    themeColor.setAttribute("content", t === "light" ? "#fafaf8" : "#0a0a0b");
+    try { localStorage.setItem("ts-theme", t); } catch (e) {}
+  }
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem("ts-theme"); } catch (e) {}
+    applyTheme(saved === "light" ? "light" : "dark");
+  })();
+  themeBtn.addEventListener("click", function () {
+    applyTheme(document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light");
+  });
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  var qs = new URLSearchParams(window.location.search);
+  var src = qs.get("nt_source") || qs.get("utm_source") || "cineon_showroom";
+  var utmMap = { yt: "youtube", clip: "naver_clip", ig: "instagram", th: "threads", cineon_showroom: "cineon_showroom" };
+  var utmSrc = utmMap[src] || src;
+
+  function trackUrl(base, item) {
+    if (!base) return "#";
+    try {
+      var u = new URL(base);
+      u.searchParams.set("nt_source", src);
+      u.searchParams.set("nt_medium", "cineon_showroom");
+      if (item.channel_no) u.searchParams.set("nt_detail", item.channel_no);
+      u.searchParams.set("nt_keyword", item.code || "cineon");
+      u.searchParams.set("utm_source", utmSrc);
+      u.searchParams.set("utm_medium", "showroom");
+      u.searchParams.set("utm_campaign", "cineon_wardrobe");
+      u.searchParams.set("utm_content", item.code || "item");
+      return u.toString();
+    } catch (e) {
+      return base;
+    }
+  }
+
+  var ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>';
+  var state = { episodes: [], activeId: "", updated: "" };
+
+  function renderTabs() {
+    var tabs = document.getElementById("epTabs");
+    tabs.innerHTML = state.episodes.map(function (ep) {
+      var cls = ep.id === state.activeId ? "ep-tab active" : "ep-tab";
+      return '<button type="button" class="' + cls + '" data-ep="' + esc(ep.id) + '">' + esc(ep.episode_label + " · " + ep.title) + '</button>';
+    }).join("");
+    tabs.querySelectorAll("[data-ep]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-ep");
+        state.activeId = id;
+        try {
+          var u = new URL(window.location.href);
+          u.searchParams.set("ep", id);
+          history.replaceState(null, "", u.pathname + u.search + u.hash);
+        } catch (e) {}
+        renderEpisode();
+      });
+    });
+  }
+
+  function renderEpisode() {
+    var ep = state.episodes.filter(function (x) { return x.id === state.activeId; })[0] || state.episodes[0];
+    if (!ep) return;
+    renderTabs();
+    document.getElementById("epHeading").textContent = ep.episode_label + " · " + ep.title;
+    document.getElementById("epSeries").textContent = ep.series || "";
+    document.getElementById("epSubtitle").textContent = ep.subtitle || "";
+    document.getElementById("epUpdated").textContent = (ep.released || state.updated || "").replace(/-/g, ".");
+    var items = Array.isArray(ep.items) ? ep.items : [];
+    document.getElementById("itemCount").textContent = String(items.length);
+
+    var list = document.getElementById("list");
+    if (!items.length) {
+      list.innerHTML = '<div class="empty">등록된 착장 상품이 없습니다.</div>';
+      return;
+    }
+
+    list.innerHTML = items.map(function (item) {
+      var href = trackUrl(item.smartstore_url, item);
+      var displayTitle = item.showroom_no ? "[" + item.showroom_no + "] " + item.product_name : item.product_name;
+      var tags = [].concat(item.colors || [], item.sizes || []).map(function (t) {
+        return '<span class="tag">' + esc(t) + '</span>';
+      }).join("");
+      return (
+        '<article class="cineon-card">' +
+          '<a class="card-link-wrap" href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">' +
+            '<div class="showcase">' +
+              '<div class="photo-box photo-box--drama">' +
+                '<img src="' + esc(item.drama_img) + '" alt="' + esc(item.character + " 극중 착장") + '" loading="eager" decoding="async">' +
+                '<span class="pill pill--drama">극중 3D 착장</span>' +
+              '</div>' +
+              '<div class="photo-box photo-box--real">' +
+                '<img src="' + esc(item.real_img) + '" alt="' + esc(displayTitle + " 실물 착용 컷") + '" loading="eager" decoding="async">' +
+                '<span class="pill pill--real">실제 판매템</span>' +
+              '</div>' +
+            '</div>' +
+            '<div class="card-body">' +
+              '<div class="card-meta">' +
+                '<div class="code-pills">' +
+                  '<span class="code-pill">' + esc(item.code) + '</span>' +
+                  (item.showroom_no ? '<span class="sr-pill">' + esc(item.showroom_no) + '</span>' : '') +
+                '</div>' +
+                '<span class="brand-txt">' + esc(item.brand) + '</span>' +
+              '</div>' +
+              '<h2 class="char-line">' + esc(item.character) + ' <span class="char-role">· ' + esc(item.role) + '</span></h2>' +
+              '<p class="quote">“' + esc(item.quote) + '”</p>' +
+              '<p class="prod-name">' + esc(displayTitle) + '</p>' +
+              (tags ? '<div class="attrs">' + tags + '</div>' : '') +
+              '<p class="price-note">실시간 가격·옵션·재고는 스마트스토어에서 확인하세요.</p>' +
+              '<div class="cta-btn"><span>스마트스토어에서 바로 보기</span>' + ARROW + '</div>' +
+            '</div>' +
+          '</a>' +
+        '</article>'
+      );
+    }).join("");
+  }
+
+  fetch("episodes.json?v=" + Date.now(), { cache: "no-store" })
+    .then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    })
+    .then(function (data) {
+      state.episodes = Array.isArray(data.episodes) ? data.episodes : [];
+      state.updated = data.updated || "";
+      var want = qs.get("ep") || (window.location.hash ? window.location.hash.replace(/^#/, "") : "");
+      var matched = state.episodes.filter(function (e) { return e.id === want; })[0];
+      state.activeId = matched ? matched.id : (state.episodes[0] ? state.episodes[0].id : "");
+      renderEpisode();
+    })
+    .catch(function (err) {
+      document.getElementById("list").innerHTML =
+        '<div class="empty">착장 목록을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.<br><small>' + esc(err && err.message) + '</small></div>';
+    });
+})();
+</script>
+</body>
+</html>

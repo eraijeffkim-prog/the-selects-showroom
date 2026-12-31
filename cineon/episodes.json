@@ -1,0 +1,88 @@
+{
+  "brand": "THE SELECTS × CINEON",
+  "updated": "2026-12-31",
+  "episodes": [
+    {
+      "id": "ep01",
+      "series": "심야알바: 역전의 3초",
+      "episode_label": "EP.01",
+      "title": "편의점 3초 타임스톱",
+      "subtitle": "마음에 든 캐릭터 아우터, 현실에서도 바로 입어보세요 — 한 벌이 다음 화 제작비가 됩니다.",
+      "released": "2026-12-31",
+      "items": [
+        {
+          "code": "EP01-1",
+          "showroom_no": "",
+          "character": "한세아",
+          "role": "타임스톱 알바",
+          "quote": "컵라면 맞아도 핏 안 무너지는 베이지 패딩",
+          "brand": "EIDER",
+          "product_name": "아이더 여성 경량 덕다운 노카라 재킷 (베이지)",
+          "colors": [
+            "베이지",
+            "크림",
+            "블랙"
+          ],
+          "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "drama_img": "img/ep01_seah_drama.jpg",
+          "real_img": "img/ep01_seah_real.jpg",
+          "channel_no": "13979736020",
+          "smartstore_url": "https://smartstore.naver.com/eraitrading/products/13979736020"
+        },
+        {
+          "code": "EP01-2",
+          "showroom_no": "No.22",
+          "character": "마동팔",
+          "role": "삼김 형님",
+          "quote": "눈밭에 굴러도 든든한 삼김 형님 패딩",
+          "brand": "MILLET",
+          "product_name": "밀레 남성 웰딩 다운 재킷",
+          "colors": [
+            "베이지",
+            "블랙",
+            "카키"
+          ],
+          "sizes": [
+            "95(M)",
+            "100(L)",
+            "105(XL)",
+            "110(XXL)"
+          ],
+          "drama_img": "img/ep01_dongpal_drama.jpg",
+          "real_img": "img/ep01_dongpal_real.jpg",
+          "channel_no": "13975987171",
+          "smartstore_url": "https://smartstore.naver.com/eraitrading/products/13975987171"
+        },
+        {
+          "code": "EP01-3",
+          "showroom_no": "No.19",
+          "character": "강민준",
+          "role": "야간 택배기사",
+          "quote": "배리어 펼칠 때 핏 사는 블랙 후드 점퍼",
+          "brand": "GUESS",
+          "product_name": "게스 남성 후드 바머 재킷",
+          "colors": [
+            "블랙",
+            "다크그레이",
+            "카키"
+          ],
+          "sizes": [
+            "95",
+            "100",
+            "105",
+            "110"
+          ],
+          "drama_img": "img/ep01_minjun_drama.jpg",
+          "real_img": "img/ep01_minjun_real.jpg",
+          "channel_no": "13960656473",
+          "smartstore_url": "https://smartstore.naver.com/eraitrading/products/13960656473"
+        }
+      ]
+    }
+  ]
+}
